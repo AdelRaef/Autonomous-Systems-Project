@@ -1,0 +1,8 @@
+[INFO] [1797021570.140174552] [lane_follower_speed]: IMU lane following enabled; waiting for camera and gyro data
+[INFO] [1797021570.163446336] [lane_follower_speed]: Encoder speed feedback enabled; waiting for wheel states
+[INFO] [1797021570.222386994] [lane_follower_speed]: Task 1: adaptive cruise 0.77 m/s; starting from course spawn
+[INFO] [1797021573.811081734] [lane_follower_speed]: Gyro calibrated at rest: bias=+0.00000 rad/s
+[INFO] [1797021589.144421846] [lane_follower_speed]: Camera finish-distance correction: -0.006 m
+[INFO] [1797021589.311980264] [lane_follower_speed]: Mission: finish, x=9.11 m, y=-0.003 m
+[INFO] [1797021591.508630963] [lane_follower_speed]: Mission: finished, x=10.06 m, y=-0.010 m
+[INFO] [1797021591.519222680] [lane_follower_speed]: TASK 1 COMPLETE | Total completion time: 16.09 s (simulation time)

@@ -1,0 +1,26 @@
+[INFO] [1797021055.331190342] [lane_follower_speed]: IMU lane following enabled; waiting for camera and gyro data
+[INFO] [1797021055.347409042] [lane_follower_speed]: Encoder speed feedback enabled; waiting for wheel states
+[INFO] [1797021055.397625438] [lane_follower_speed]: Task 1: adaptive cruise 0.77 m/s; starting from course spawn
+[INFO] [1797021055.999914175] [lane_follower_speed]: Gyro calibrated at rest: bias=+0.00000 rad/s
+[INFO] [1797021069.579901629] [lane_follower_speed]: Camera finish-distance correction: +0.000 m
+[INFO] [1797021069.741742787] [lane_follower_speed]: Mission: finish, x=9.13 m, y=-0.000 m
+[INFO] [1797021072.044362151] [lane_follower_speed]: Mission: finished, x=10.05 m, y=-0.000 m
+[INFO] [1797021072.058472194] [lane_follower_speed]: TASK 1 COMPLETE | Total completion time: 13.93 s (simulation time)
+Traceback (most recent call last):
+  File "/mnt/c/Users/GHOST/Documents/ChatGPT/Autonomous Systems Project/ros_integration/mission_controller.py", line 416, in <module>
+    main()
+  File "/mnt/c/Users/GHOST/Documents/ChatGPT/Autonomous Systems Project/ros_integration/mission_controller.py", line 399, in main
+    executor.spin()
+  File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 323, in spin
+    self.spin_once()
+  File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 812, in spin_once
+    self._spin_once_impl(timeout_sec)
+  File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 809, in _spin_once_impl
+    raise handler.exception()
+  File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/task.py", line 309, in _execute_coroutine_step
+    result = coro.send(None)
+  File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 478, in handler
+    arg = take_from_wait_list(entity)
+  File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 400, in _take_subscription
+    msg_info = sub.handle.take_message(sub.msg_type, sub.raw)
+RuntimeError: Unable to convert call argument to Python object (compile in debug mode for details)
