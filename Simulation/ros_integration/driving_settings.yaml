@@ -1,0 +1,34 @@
+# Edit the values, save this file, and restart Terminal 4.
+# Speeds: m/s. Distances: meters. Acceleration: m/s^2. Angles: radians.
+# Both tasks use these settings; task is selected separately on the command line.
+lane_follower_speed:
+  ros__parameters:
+    # STRAIGHT NAVIGATION
+    cruise_speed: 1.00
+    acceleration: 0.6
+    deceleration: 0.65           # normal braking ramp, m/s^2
+
+    # CENTERING / STEERING
+    correction_speed: 1.00
+    lane_error_slow: 0.03         # normalized camera error, not meters
+    lane_error_full_slow: 0.22
+    heading_slow: 0.025           # radians (~1.43 deg)
+    heading_full_slow: 0.185      # radians (~10.60 deg)
+    turn_rate_slow: 0.08          # commanded yaw rate, rad/s
+    turn_rate_full_slow: 0.43
+
+    # OBSTACLES (distance from front ToF sensor)
+    obstacle_slow_distance: 1.20 # start progressively slowing
+    switch_distance: 0.60         # start lane change (Task 2)
+    obstacle_approach_speed: 0.12 # target minimum near lane-change trigger
+    lane_change_speed: 0.2      # maximum during lane change
+    recenter_speed: 0.14        # rolling heading/lane recovery speed
+    close_obstacle_distance: 0.45
+    close_obstacle_speed: 0.06
+    emergency_stop_distance: 0.20
+
+    # FINISH (remaining distance to the controller's stop position)
+    finish_slow_distance: 0.4   # requested slow zone; braking may start earlier
+    finish_speed: 0.3           # finish approach speed
+    finish_control_distance: 0.955 # steering handoff; independent of slowdown
+    finish_deceleration: 0.50    # final braking rate, m/s^2
