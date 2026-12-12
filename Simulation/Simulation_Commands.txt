@@ -1,0 +1,153 @@
+AUTONOMOUS SYSTEMS PROJECT — SIMULATION COMMAND CHEAT SHEET
+==========================================================
+Run the commands in Ubuntu 22.04 / WSL, not Windows PowerShell.
+This sheet uses the final GitHub repository cloned in your Ubuntu home folder.
+
+PREPARATION (once after cloning, or after changing ROS packages)
+----------------------------------------------------------------
+cd ~/Autonomous-Systems-Project/Simulation/ros2_workspace
+source /opt/ros/humble/setup.bash
+colcon build --symlink-install
+source install/setup.bash
+
+TASK 1 — FOUR TERMINALS
+-----------------------
+TERMINAL 1: Gazebo
+cd ~/Autonomous-Systems-Project/Simulation/ros2_workspace
+source /opt/ros/humble/setup.bash
+source install/setup.bash
+ros2 launch amr_gazebo simulation.launch.py task:=1 model:=cad
+
+Wait until the AMR spawns; press Play in Gazebo.
+
+TERMINAL 2: Lane detection
+cd ~/Autonomous-Systems-Project/Simulation/ros_integration
+source /opt/ros/humble/setup.bash
+python3 lane_detector.py
+
+TERMINAL 3: Camera viewer
+source /opt/ros/humble/setup.bash
+ros2 run rqt_image_view rqt_image_view
+
+Select /lane/debug_image (detection overlay) or /camera/image_raw (raw image).
+
+TERMINAL 4: Autonomous control panel (recommended real-car profile)
+cd ~/Autonomous-Systems-Project/Simulation/ros_integration
+source /opt/ros/humble/setup.bash
+python3 mission_panel.py --task 1 --config driving_settings_real_car.yaml
+
+Click Start / Restart task in the panel. Completion time appears in Terminal 4.
+Click Stop controller to stop. Restart loads the selected YAML again.
+
+TASK 2 — SAME FOUR TERMINALS
+----------------------------
+Stop the Task 1 controller and Gazebo. Keep the detector and viewer running.
+In Terminal 1:
+cd ~/Autonomous-Systems-Project/Simulation/ros2_workspace
+source /opt/ros/humble/setup.bash
+source install/setup.bash
+ros2 launch amr_gazebo simulation.launch.py task:=2 model:=cad
+
+Press Play in Gazebo.
+
+In Terminal 4:
+cd ~/Autonomous-Systems-Project/Simulation/ros_integration
+source /opt/ros/humble/setup.bash
+python3 mission_panel.py --task 2 --config driving_settings_real_car.yaml
+
+Click Start / Restart task.
+
+ALTERNATIVE CONFIGURATIONS (Terminal 4)
+--------------------------------------
+Fastest IDEAL simulation (not hardware calibrated):
+python3 mission_panel.py --task 1 --config driving_settings_fast.yaml
+python3 mission_panel.py --task 2 --config driving_settings_fast.yaml
+
+Conservative motor-limited profile (earlier experiment):
+python3 mission_panel.py --task 1 --config driving_settings_real_car_conservative.yaml
+python3 mission_panel.py --task 2 --config driving_settings_real_car_conservative.yaml
+
+General tuning profile:
+python3 mission_panel.py --task 1 --config driving_settings.yaml
+python3 mission_panel.py --task 2 --config driving_settings.yaml
+
+Choose ONE command matching the currently running Gazebo task. Stop any
+previous controller/panel before starting another.
+
+RUN AUTONOMOUS CONTROLLER DIRECTLY (without the panel)
+-----------------------------------------------------
+Start at the original spawn pose; Gazebo and lane detector must be running.
+
+cd ~/Autonomous-Systems-Project/Simulation/ros_integration
+source /opt/ros/humble/setup.bash
+python3 mission_controller.py --ros-args --params-file driving_settings_real_car.yaml -p task:=1
+
+For Task 2:
+python3 mission_controller.py --ros-args --params-file driving_settings_real_car.yaml -p task:=2
+
+Stop with Ctrl+C. Never run this alongside the panel.
+
+MANUAL CONTROL / SENSOR CHECKS (optional)
+-----------------------------------------
+Use manual driving ONLY while the autonomous controller is stopped.
+source /opt/ros/humble/setup.bash
+ros2 run teleop_twist_keyboard teleop_twist_keyboard
+
+If teleop is not installed: sudo apt install ros-humble-teleop-twist-keyboard
+
+Inspect available topics:
+ros2 topic list
+ros2 topic echo /imu/data
+ros2 topic echo /joint_states
+ros2 topic echo /tof/range
+ros2 topic echo /mission/status
+ros2 topic echo /mission/completion_time
+ros2 topic echo /lane/target_speed
+ros2 topic echo /lane/measured_speed
+ros2 topic echo /mission/measured_peak_wheel_rpm
+ros2 topic hz /camera/image_raw
+
+The /tof/range and /mission/* topics are provided by the autonomous controller
+when it is running. Stop continuous topic output using Ctrl+C.
+
+UNIT TESTS AND FULL VALIDATION (optional)
+----------------------------------------
+cd ~/Autonomous-Systems-Project/Simulation/ros_integration
+python3 -m unittest test_adaptive_speed test_motor_limits test_wheel_feedback test_navigation_fusion
+
+Close interactive Gazebo and the controller before the full robustness suite.
+cd ~/Autonomous-Systems-Project/Simulation/ros2_workspace
+source /opt/ros/humble/setup.bash
+source install/setup.bash
+cd ../ros_integration
+python3 -u validation/robust_suite.py my_test driving_settings_real_car.yaml
+python3 validation/report_robustness.py my_test
+
+Use a new prefix instead of my_test to run a new full 32-case suite.
+
+ORIGINAL LOCAL WORKSPACE (if not using the GitHub clone)
+--------------------------------------------------------
+Gazebo:
+cd ~/autonomous_ws
+source /opt/ros/humble/setup.bash
+source install/setup.bash
+ros2 launch amr_gazebo simulation.launch.py task:=1 model:=cad
+
+Controllers:
+cd "/mnt/c/Users/GHOST/Documents/ChatGPT/Autonomous Systems Project/ros_integration"
+source /opt/ros/humble/setup.bash
+python3 lane_detector.py
+
+In a separate Terminal 4 (same folder):
+python3 mission_panel.py --task 1 --config driving_settings_real_car.yaml
+
+Change task:=1 and --task 1 to 2 for Task 2.
+The same rqt_image_view command works for both workspaces.
+
+IMPORTANT
+---------
+- Only one Gazebo task and one autonomous/manual controller at a time.
+- Use driving_settings_real_car.yaml as the validated reference.
+- The fastest profile is for ideal simulation only.
+- After editing a YAML, save and click Start / Restart task.
+- Calibration requires the robot to be stationary at the start.
