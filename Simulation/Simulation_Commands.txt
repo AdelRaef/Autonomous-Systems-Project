@@ -3,19 +3,23 @@ AUTONOMOUS SYSTEMS PROJECT — SIMULATION COMMAND CHEAT SHEET
 Run the commands in Ubuntu 22.04 / WSL, not Windows PowerShell.
 This sheet uses the final GitHub repository cloned in your Ubuntu home folder.
 
-PREPARATION (once after cloning, or after changing ROS packages)
+PREPARATION (optional before first launch, required after changing ROS packages)
 ----------------------------------------------------------------
 cd ~/Autonomous-Systems-Project/Simulation/ros2_workspace
 source /opt/ros/humble/setup.bash
 colcon build --symlink-install
 source install/setup.bash
 
+The Gazebo launch blocks below build automatically if install/setup.bash is missing.
+You can start directly with either task.
+
 TASK 1 — FOUR TERMINALS
 -----------------------
 TERMINAL 1: Gazebo
-cd ~/Autonomous-Systems-Project/Simulation/ros2_workspace
-source /opt/ros/humble/setup.bash
-source install/setup.bash
+cd ~/Autonomous-Systems-Project/Simulation/ros2_workspace &&
+source /opt/ros/humble/setup.bash &&
+{ [ -f install/setup.bash ] || colcon build --symlink-install; } &&
+source install/setup.bash &&
 ros2 launch amr_gazebo simulation.launch.py task:=1 model:=cad
 
 Wait until the AMR spawns; press Play in Gazebo.
@@ -43,9 +47,10 @@ TASK 2 — SAME FOUR TERMINALS
 ----------------------------
 Stop the Task 1 controller and Gazebo. Keep the detector and viewer running.
 In Terminal 1:
-cd ~/Autonomous-Systems-Project/Simulation/ros2_workspace
-source /opt/ros/humble/setup.bash
-source install/setup.bash
+cd ~/Autonomous-Systems-Project/Simulation/ros2_workspace &&
+source /opt/ros/humble/setup.bash &&
+{ [ -f install/setup.bash ] || colcon build --symlink-install; } &&
+source install/setup.bash &&
 ros2 launch amr_gazebo simulation.launch.py task:=2 model:=cad
 
 Press Play in Gazebo.
@@ -138,7 +143,9 @@ cd "/mnt/c/Users/GHOST/Documents/ChatGPT/Autonomous Systems Project/ros_integrat
 source /opt/ros/humble/setup.bash
 python3 lane_detector.py
 
-In a separate Terminal 4 (same folder):
+In a separate Terminal 4:
+cd "/mnt/c/Users/GHOST/Documents/ChatGPT/Autonomous Systems Project/ros_integration"
+source /opt/ros/humble/setup.bash
 python3 mission_panel.py --task 1 --config driving_settings_real_car.yaml
 
 Change task:=1 and --task 1 to 2 for Task 2.
