@@ -1,0 +1,3373 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<SimscapeMultibodyImportXML version="2.0" xmlns="urn:mathworks:SimscapeMultibody:import" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+<Created by="" on="12/09/26||17:54:57" using="Simscape Multibody Link Version 7.4" from="SolidWorks 34.4.1"/>
+<ModelUnits mass="kilogram" length="millimeter"/>
+<DataUnits mass="kilogram" length="meter"/>
+<RootAssembly name="Chassis" uid="Chassis" version="760">
+<AssemblyFile name="Chassis.SLDASM" type="SolidWorks Assembly"/>
+<InstanceTree>
+<Instance name="Body28-1" uid="Body28-1" grounded="true" entityUid="Body28*:*Default">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>0 0 0</Translation>
+</Transform>
+</Instance>
+<Instance name="Body7-1" uid="Body7-1" grounded="true" entityUid="Body7*:*Default">
+<Transform>
+<Rotation>1 0 0 0 -1 0 0 0 -1</Rotation>
+<Translation>0.0070000000004999119 0.47799999999999998 0.1605</Translation>
+</Transform>
+</Instance>
+<Instance name="Assem2^Chassis-1" uid="Assem2^Chassis-1" entityUid="Assem2^Chassis" rigid="true">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>0.00010197706574456913 -0.0012554373534617858 -0.0029999999999999888</Translation>
+</Transform>
+<Instance name="Body34-1" uid="Body34-1" grounded="true" entityUid="Body34*:*Default">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>0 0 0</Translation>
+</Transform>
+</Instance>
+<Instance name="Body36-1" uid="Body36-1" grounded="true" entityUid="Body36*:*Default">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>0 0 0</Translation>
+</Transform>
+</Instance>
+<Instance name="Body29-1" uid="Body29-1" grounded="true" entityUid="Body29*:*Default">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>0 0 0</Translation>
+</Transform>
+</Instance>
+<Instance name="Body30-1" uid="Body30-1" grounded="true" entityUid="Body30*:*Default">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>0 0 0</Translation>
+</Transform>
+</Instance>
+<Instance name="Body32-1" uid="Body32-1" grounded="true" entityUid="Body32*:*Default">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>0 0 0</Translation>
+</Transform>
+</Instance>
+</Instance>
+<Instance name="Body47-1" uid="Body47-1" grounded="true" entityUid="Body47*:*Default">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>0 0 0</Translation>
+</Transform>
+</Instance>
+<Instance name="Body48-1" uid="Body48-1" grounded="true" entityUid="Body48*:*Default">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>0 0 0</Translation>
+</Transform>
+</Instance>
+<Instance name="Body51-1" uid="Body51-1" entityUid="Body51*:*Default">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>0 0 -0.0029999999999999888</Translation>
+</Transform>
+</Instance>
+<Instance name="DT-Y6593 AITRIP EPS32 38P DEVELOPMENT BOARD.STEP-1" uid="DT-Y6593 AITRIP EPS32 38P DEVELOPMENT BOARD.STEP-1" entityUid="DT-Y6593 AITRIP EPS32 38P DEVELOPMENT BOARD.STEP" rigid="true">
+<Transform>
+<Rotation>0.99999999999999989 0 -1.6653345369377348e-16 -1.6653345369377348e-16 1.2860390438010015e-16 -0.99999999999999989 0 1 1.2860390438009998e-16</Rotation>
+<Translation>0.074349999999999999 0.090783342713064791 0.056999999999999988</Translation>
+</Transform>
+<Instance name="DT-Y6593 AITRIP EPS32 38P DEVELOPMENT BOARD old.STEP.STEP-1" uid="DT-Y6593 AITRIP EPS32 38P DEVELOPMENT BOARD old.STEP.STEP-1" grounded="true" entityUid="DT-Y6593 AITRIP EPS32 38P DEVELOPMENT BOARD old.STEP.STEP" rigid="true">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>0 0 0</Translation>
+</Transform>
+<Instance name="1x19 Position 2.54mm Pitch Female Header-1_4.STEP.STEP-2" uid="1x19 Position 2.54mm Pitch Female Header-1_4.STEP.STEP-2" grounded="true" entityUid="1x19 Position 2.54mm Pitch Female Header-1_4.STEP.STEP" rigid="true">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>0.017699999999999994 0.0057500000000000051 -0.022859999999999991</Translation>
+</Transform>
+<Instance name="Dupont Pin.STEP-0_4.STEP.STEP-2" uid="Dupont Pin.STEP-0_4.STEP.STEP-2" grounded="true" entityUid="Dupont Pin.STEP-0_4.STEP.STEP*:*Default">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>0 -0.0074499999999999983 0.010160000000000002</Translation>
+</Transform>
+</Instance>
+<Instance name="Dupont Pin.STEP-0_4.STEP.STEP-5" uid="Dupont Pin.STEP-0_4.STEP.STEP-5" grounded="true" entityUid="Dupont Pin.STEP-0_4.STEP.STEP*:*Default">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>0 -0.0074499999999999983 0.015240000000000004</Translation>
+</Transform>
+</Instance>
+<Instance name="Dupont Pin.STEP-0_4.STEP.STEP-1" uid="Dupont Pin.STEP-0_4.STEP.STEP-1" grounded="true" entityUid="Dupont Pin.STEP-0_4.STEP.STEP*:*Default">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>0 -0.0074499999999999983 0.0025400000000000006</Translation>
+</Transform>
+</Instance>
+<Instance name="Dupont Pin.STEP-0_4.STEP.STEP-4" uid="Dupont Pin.STEP-0_4.STEP.STEP-4" grounded="true" entityUid="Dupont Pin.STEP-0_4.STEP.STEP*:*Default">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>0 -0.0074500000000000052 0.022859999999999991</Translation>
+</Transform>
+</Instance>
+<Instance name="Dupont Pin.STEP-0_4.STEP.STEP-6" uid="Dupont Pin.STEP-0_4.STEP.STEP-6" grounded="true" entityUid="Dupont Pin.STEP-0_4.STEP.STEP*:*Default">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>0 -0.0074500000000000052 0.020320000000000005</Translation>
+</Transform>
+</Instance>
+<Instance name="Dupont Pin.STEP-0_4.STEP.STEP-3" uid="Dupont Pin.STEP-0_4.STEP.STEP-3" grounded="true" entityUid="Dupont Pin.STEP-0_4.STEP.STEP*:*Default">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>0 -0.0074499999999999983 0.012700000000000003</Translation>
+</Transform>
+</Instance>
+<Instance name="Dupont Pin.STEP-0_4.STEP.STEP-8" uid="Dupont Pin.STEP-0_4.STEP.STEP-8" grounded="true" entityUid="Dupont Pin.STEP-0_4.STEP.STEP*:*Default">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>0 -0.0074499999999999983 0.0050800000000000012</Translation>
+</Transform>
+</Instance>
+<Instance name="Dupont Pin.STEP-0_4.STEP.STEP-15" uid="Dupont Pin.STEP-0_4.STEP.STEP-15" grounded="true" entityUid="Dupont Pin.STEP-0_4.STEP.STEP*:*Default">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>0 -0.0074500000000000052 0.027939999999999993</Translation>
+</Transform>
+</Instance>
+<Instance name="Dupont Pin.STEP-0_4.STEP.STEP-9" uid="Dupont Pin.STEP-0_4.STEP.STEP-9" grounded="true" entityUid="Dupont Pin.STEP-0_4.STEP.STEP*:*Default">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>0 -0.0074499999999999983 0.01777999999999999</Translation>
+</Transform>
+</Instance>
+<Instance name="Dupont Pin.STEP-0_4.STEP.STEP-18" uid="Dupont Pin.STEP-0_4.STEP.STEP-18" grounded="true" entityUid="Dupont Pin.STEP-0_4.STEP.STEP*:*Default">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>0 -0.0074500000000000052 0.040639999999999996</Translation>
+</Transform>
+</Instance>
+<Instance name="Dupont Pin.STEP-0_4.STEP.STEP-19" uid="Dupont Pin.STEP-0_4.STEP.STEP-19" grounded="true" entityUid="Dupont Pin.STEP-0_4.STEP.STEP*:*Default">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>0 -0.0074499999999999983 0</Translation>
+</Transform>
+</Instance>
+<Instance name="Dupont Pin.STEP-0_4.STEP.STEP-10" uid="Dupont Pin.STEP-0_4.STEP.STEP-10" grounded="true" entityUid="Dupont Pin.STEP-0_4.STEP.STEP*:*Default">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>0 -0.0074500000000000052 0.043179999999999996</Translation>
+</Transform>
+</Instance>
+<Instance name="Dupont Pin.STEP-0_4.STEP.STEP-13" uid="Dupont Pin.STEP-0_4.STEP.STEP-13" grounded="true" entityUid="Dupont Pin.STEP-0_4.STEP.STEP*:*Default">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>0 -0.0074500000000000052 0.030479999999999993</Translation>
+</Transform>
+</Instance>
+<Instance name="Dupont Pin.STEP-0_4.STEP.STEP-11" uid="Dupont Pin.STEP-0_4.STEP.STEP-11" grounded="true" entityUid="Dupont Pin.STEP-0_4.STEP.STEP*:*Default">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>0 -0.0074500000000000052 0.038099999999999995</Translation>
+</Transform>
+</Instance>
+<Instance name="Dupont Pin.STEP-0_4.STEP.STEP-14" uid="Dupont Pin.STEP-0_4.STEP.STEP-14" grounded="true" entityUid="Dupont Pin.STEP-0_4.STEP.STEP*:*Default">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>0 -0.0074500000000000052 0.035559999999999994</Translation>
+</Transform>
+</Instance>
+<Instance name="Dupont Pin.STEP-0_4.STEP.STEP-7" uid="Dupont Pin.STEP-0_4.STEP.STEP-7" grounded="true" entityUid="Dupont Pin.STEP-0_4.STEP.STEP*:*Default">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>0 -0.0074499999999999983 0.0076200000000000018</Translation>
+</Transform>
+</Instance>
+<Instance name="Dupont Pin.STEP-0_4.STEP.STEP-12" uid="Dupont Pin.STEP-0_4.STEP.STEP-12" grounded="true" entityUid="Dupont Pin.STEP-0_4.STEP.STEP*:*Default">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>0 -0.0074499999999999983 0.045719999999999983</Translation>
+</Transform>
+</Instance>
+<Instance name="Dupont Pin.STEP-0_4.STEP.STEP-16" uid="Dupont Pin.STEP-0_4.STEP.STEP-16" grounded="true" entityUid="Dupont Pin.STEP-0_4.STEP.STEP*:*Default">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>0 -0.0074500000000000052 0.025399999999999992</Translation>
+</Transform>
+</Instance>
+<Instance name="Dupont Pin.STEP-0_4.STEP.STEP-17" uid="Dupont Pin.STEP-0_4.STEP.STEP-17" grounded="true" entityUid="Dupont Pin.STEP-0_4.STEP.STEP*:*Default">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>0 -0.0074500000000000052 0.033019999999999994</Translation>
+</Transform>
+</Instance>
+<Instance name="1x19 Position 2.54mm Pitch Female Header.STEP-1_4.STEP.STEP-1" uid="1x19 Position 2.54mm Pitch Female Header.STEP-1_4.STEP.STEP-1" grounded="true" entityUid="1x19 Position 2.54mm Pitch Female Header.STEP-1_4.STEP.STEP*:*Default">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>0 0 0</Translation>
+</Transform>
+</Instance>
+</Instance>
+<Instance name="1x19 Position 2.54mm Pitch Female Header_4.STEP.STEP-1" uid="1x19 Position 2.54mm Pitch Female Header_4.STEP.STEP-1" grounded="true" entityUid="1x19 Position 2.54mm Pitch Female Header_4.STEP.STEP" rigid="true">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>-0.012699999999999996 0.0057500000000000051 -0.022859999999999991</Translation>
+</Transform>
+<Instance name="Dupont Pin.STEP_4.STEP.STEP-1" uid="Dupont Pin.STEP_4.STEP.STEP-1" grounded="true" entityUid="Dupont Pin.STEP_4.STEP.STEP*:*Default">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>0 -0.0074499999999999983 0.0025400000000000006</Translation>
+</Transform>
+</Instance>
+<Instance name="Dupont Pin.STEP_4.STEP.STEP-2" uid="Dupont Pin.STEP_4.STEP.STEP-2" grounded="true" entityUid="Dupont Pin.STEP_4.STEP.STEP*:*Default">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>0 -0.0074499999999999983 0.010160000000000002</Translation>
+</Transform>
+</Instance>
+<Instance name="Dupont Pin.STEP_4.STEP.STEP-4" uid="Dupont Pin.STEP_4.STEP.STEP-4" grounded="true" entityUid="Dupont Pin.STEP_4.STEP.STEP*:*Default">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>0 -0.0074499999999999983 0.022859999999999991</Translation>
+</Transform>
+</Instance>
+<Instance name="Dupont Pin.STEP_4.STEP.STEP-10" uid="Dupont Pin.STEP_4.STEP.STEP-10" grounded="true" entityUid="Dupont Pin.STEP_4.STEP.STEP*:*Default">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>0 -0.0074500000000000052 0.043179999999999996</Translation>
+</Transform>
+</Instance>
+<Instance name="Dupont Pin.STEP_4.STEP.STEP-14" uid="Dupont Pin.STEP_4.STEP.STEP-14" grounded="true" entityUid="Dupont Pin.STEP_4.STEP.STEP*:*Default">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>0 -0.0074500000000000052 0.035559999999999994</Translation>
+</Transform>
+</Instance>
+<Instance name="Dupont Pin.STEP_4.STEP.STEP-3" uid="Dupont Pin.STEP_4.STEP.STEP-3" grounded="true" entityUid="Dupont Pin.STEP_4.STEP.STEP*:*Default">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>0 -0.0074499999999999983 0.012700000000000003</Translation>
+</Transform>
+</Instance>
+<Instance name="Dupont Pin.STEP_4.STEP.STEP-17" uid="Dupont Pin.STEP_4.STEP.STEP-17" grounded="true" entityUid="Dupont Pin.STEP_4.STEP.STEP*:*Default">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>0 -0.0074500000000000052 0.033019999999999994</Translation>
+</Transform>
+</Instance>
+<Instance name="Dupont Pin.STEP_4.STEP.STEP-6" uid="Dupont Pin.STEP_4.STEP.STEP-6" grounded="true" entityUid="Dupont Pin.STEP_4.STEP.STEP*:*Default">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>0 -0.0074499999999999983 0.020320000000000005</Translation>
+</Transform>
+</Instance>
+<Instance name="Dupont Pin.STEP_4.STEP.STEP-9" uid="Dupont Pin.STEP_4.STEP.STEP-9" grounded="true" entityUid="Dupont Pin.STEP_4.STEP.STEP*:*Default">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>0 -0.0074499999999999983 0.01777999999999999</Translation>
+</Transform>
+</Instance>
+<Instance name="Dupont Pin.STEP_4.STEP.STEP-5" uid="Dupont Pin.STEP_4.STEP.STEP-5" grounded="true" entityUid="Dupont Pin.STEP_4.STEP.STEP*:*Default">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>0 -0.0074499999999999983 0.015240000000000004</Translation>
+</Transform>
+</Instance>
+<Instance name="Dupont Pin.STEP_4.STEP.STEP-11" uid="Dupont Pin.STEP_4.STEP.STEP-11" grounded="true" entityUid="Dupont Pin.STEP_4.STEP.STEP*:*Default">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>0 -0.0074500000000000052 0.038099999999999995</Translation>
+</Transform>
+</Instance>
+<Instance name="Dupont Pin.STEP_4.STEP.STEP-8" uid="Dupont Pin.STEP_4.STEP.STEP-8" grounded="true" entityUid="Dupont Pin.STEP_4.STEP.STEP*:*Default">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>0 -0.0074499999999999983 0.0050800000000000012</Translation>
+</Transform>
+</Instance>
+<Instance name="Dupont Pin.STEP_4.STEP.STEP-7" uid="Dupont Pin.STEP_4.STEP.STEP-7" grounded="true" entityUid="Dupont Pin.STEP_4.STEP.STEP*:*Default">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>0 -0.0074499999999999983 0.0076200000000000018</Translation>
+</Transform>
+</Instance>
+<Instance name="Dupont Pin.STEP_4.STEP.STEP-12" uid="Dupont Pin.STEP_4.STEP.STEP-12" grounded="true" entityUid="Dupont Pin.STEP_4.STEP.STEP*:*Default">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>0 -0.0074499999999999983 0.045719999999999983</Translation>
+</Transform>
+</Instance>
+<Instance name="Dupont Pin.STEP_4.STEP.STEP-13" uid="Dupont Pin.STEP_4.STEP.STEP-13" grounded="true" entityUid="Dupont Pin.STEP_4.STEP.STEP*:*Default">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>0 -0.0074500000000000052 0.030479999999999993</Translation>
+</Transform>
+</Instance>
+<Instance name="Dupont Pin.STEP_4.STEP.STEP-15" uid="Dupont Pin.STEP_4.STEP.STEP-15" grounded="true" entityUid="Dupont Pin.STEP_4.STEP.STEP*:*Default">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>0 -0.0074500000000000052 0.027939999999999993</Translation>
+</Transform>
+</Instance>
+<Instance name="Dupont Pin.STEP_4.STEP.STEP-16" uid="Dupont Pin.STEP_4.STEP.STEP-16" grounded="true" entityUid="Dupont Pin.STEP_4.STEP.STEP*:*Default">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>0 -0.0074500000000000052 0.025399999999999992</Translation>
+</Transform>
+</Instance>
+<Instance name="1x19 Position 2.54mm Pitch Female Header.STEP_4.STEP.STEP-1" uid="1x19 Position 2.54mm Pitch Female Header.STEP_4.STEP.STEP-1" grounded="true" entityUid="1x19 Position 2.54mm Pitch Female Header.STEP_4.STEP.STEP*:*Default">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>0 0 0</Translation>
+</Transform>
+</Instance>
+<Instance name="Dupont Pin.STEP_4.STEP.STEP-18" uid="Dupont Pin.STEP_4.STEP.STEP-18" grounded="true" entityUid="Dupont Pin.STEP_4.STEP.STEP*:*Default">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>0 -0.0074500000000000052 0.040639999999999996</Translation>
+</Transform>
+</Instance>
+<Instance name="Dupont Pin.STEP_4.STEP.STEP-19" uid="Dupont Pin.STEP_4.STEP.STEP-19" grounded="true" entityUid="Dupont Pin.STEP_4.STEP.STEP*:*Default">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>0 -0.0074499999999999983 0</Translation>
+</Transform>
+</Instance>
+</Instance>
+<Instance name="1x19 Position 2.54mm Pitch Female Header-1_4.STEP.STEP-1" uid="1x19 Position 2.54mm Pitch Female Header-1_4.STEP.STEP-1" grounded="true" entityUid="1x19 Position 2.54mm Pitch Female Header-1_4.STEP.STEP" rigid="true">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>-0.017699999999999994 0.0057500000000000051 -0.022859999999999991</Translation>
+</Transform>
+<Instance name="Dupont Pin.STEP-0_4.STEP.STEP-2" uid="Dupont Pin.STEP-0_4.STEP.STEP-2" grounded="true" entityUid="Dupont Pin.STEP-0_4.STEP.STEP*:*Default">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>0 -0.0074499999999999983 0.010160000000000002</Translation>
+</Transform>
+</Instance>
+<Instance name="Dupont Pin.STEP-0_4.STEP.STEP-5" uid="Dupont Pin.STEP-0_4.STEP.STEP-5" grounded="true" entityUid="Dupont Pin.STEP-0_4.STEP.STEP*:*Default">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>0 -0.0074499999999999983 0.015240000000000004</Translation>
+</Transform>
+</Instance>
+<Instance name="Dupont Pin.STEP-0_4.STEP.STEP-1" uid="Dupont Pin.STEP-0_4.STEP.STEP-1" grounded="true" entityUid="Dupont Pin.STEP-0_4.STEP.STEP*:*Default">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>0 -0.0074499999999999983 0.0025400000000000006</Translation>
+</Transform>
+</Instance>
+<Instance name="Dupont Pin.STEP-0_4.STEP.STEP-4" uid="Dupont Pin.STEP-0_4.STEP.STEP-4" grounded="true" entityUid="Dupont Pin.STEP-0_4.STEP.STEP*:*Default">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>0 -0.0074499999999999983 0.022859999999999991</Translation>
+</Transform>
+</Instance>
+<Instance name="Dupont Pin.STEP-0_4.STEP.STEP-6" uid="Dupont Pin.STEP-0_4.STEP.STEP-6" grounded="true" entityUid="Dupont Pin.STEP-0_4.STEP.STEP*:*Default">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>0 -0.0074499999999999983 0.020320000000000005</Translation>
+</Transform>
+</Instance>
+<Instance name="Dupont Pin.STEP-0_4.STEP.STEP-3" uid="Dupont Pin.STEP-0_4.STEP.STEP-3" grounded="true" entityUid="Dupont Pin.STEP-0_4.STEP.STEP*:*Default">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>0 -0.0074499999999999983 0.012700000000000003</Translation>
+</Transform>
+</Instance>
+<Instance name="Dupont Pin.STEP-0_4.STEP.STEP-8" uid="Dupont Pin.STEP-0_4.STEP.STEP-8" grounded="true" entityUid="Dupont Pin.STEP-0_4.STEP.STEP*:*Default">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>0 -0.0074499999999999983 0.0050800000000000012</Translation>
+</Transform>
+</Instance>
+<Instance name="Dupont Pin.STEP-0_4.STEP.STEP-15" uid="Dupont Pin.STEP-0_4.STEP.STEP-15" grounded="true" entityUid="Dupont Pin.STEP-0_4.STEP.STEP*:*Default">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>0 -0.0074500000000000052 0.027939999999999993</Translation>
+</Transform>
+</Instance>
+<Instance name="Dupont Pin.STEP-0_4.STEP.STEP-9" uid="Dupont Pin.STEP-0_4.STEP.STEP-9" grounded="true" entityUid="Dupont Pin.STEP-0_4.STEP.STEP*:*Default">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>0 -0.0074499999999999983 0.01777999999999999</Translation>
+</Transform>
+</Instance>
+<Instance name="Dupont Pin.STEP-0_4.STEP.STEP-18" uid="Dupont Pin.STEP-0_4.STEP.STEP-18" grounded="true" entityUid="Dupont Pin.STEP-0_4.STEP.STEP*:*Default">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>0 -0.0074500000000000052 0.040639999999999996</Translation>
+</Transform>
+</Instance>
+<Instance name="Dupont Pin.STEP-0_4.STEP.STEP-19" uid="Dupont Pin.STEP-0_4.STEP.STEP-19" grounded="true" entityUid="Dupont Pin.STEP-0_4.STEP.STEP*:*Default">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>0 -0.0074499999999999983 0</Translation>
+</Transform>
+</Instance>
+<Instance name="Dupont Pin.STEP-0_4.STEP.STEP-10" uid="Dupont Pin.STEP-0_4.STEP.STEP-10" grounded="true" entityUid="Dupont Pin.STEP-0_4.STEP.STEP*:*Default">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>0 -0.0074500000000000052 0.043179999999999996</Translation>
+</Transform>
+</Instance>
+<Instance name="Dupont Pin.STEP-0_4.STEP.STEP-13" uid="Dupont Pin.STEP-0_4.STEP.STEP-13" grounded="true" entityUid="Dupont Pin.STEP-0_4.STEP.STEP*:*Default">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>0 -0.0074500000000000052 0.030479999999999993</Translation>
+</Transform>
+</Instance>
+<Instance name="Dupont Pin.STEP-0_4.STEP.STEP-11" uid="Dupont Pin.STEP-0_4.STEP.STEP-11" grounded="true" entityUid="Dupont Pin.STEP-0_4.STEP.STEP*:*Default">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>0 -0.0074500000000000052 0.038099999999999995</Translation>
+</Transform>
+</Instance>
+<Instance name="Dupont Pin.STEP-0_4.STEP.STEP-14" uid="Dupont Pin.STEP-0_4.STEP.STEP-14" grounded="true" entityUid="Dupont Pin.STEP-0_4.STEP.STEP*:*Default">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>0 -0.0074500000000000052 0.035559999999999994</Translation>
+</Transform>
+</Instance>
+<Instance name="Dupont Pin.STEP-0_4.STEP.STEP-7" uid="Dupont Pin.STEP-0_4.STEP.STEP-7" grounded="true" entityUid="Dupont Pin.STEP-0_4.STEP.STEP*:*Default">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>0 -0.0074499999999999983 0.0076200000000000018</Translation>
+</Transform>
+</Instance>
+<Instance name="Dupont Pin.STEP-0_4.STEP.STEP-12" uid="Dupont Pin.STEP-0_4.STEP.STEP-12" grounded="true" entityUid="Dupont Pin.STEP-0_4.STEP.STEP*:*Default">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>0 -0.0074499999999999983 0.045719999999999983</Translation>
+</Transform>
+</Instance>
+<Instance name="Dupont Pin.STEP-0_4.STEP.STEP-16" uid="Dupont Pin.STEP-0_4.STEP.STEP-16" grounded="true" entityUid="Dupont Pin.STEP-0_4.STEP.STEP*:*Default">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>0 -0.0074500000000000052 0.025399999999999992</Translation>
+</Transform>
+</Instance>
+<Instance name="Dupont Pin.STEP-0_4.STEP.STEP-17" uid="Dupont Pin.STEP-0_4.STEP.STEP-17" grounded="true" entityUid="Dupont Pin.STEP-0_4.STEP.STEP*:*Default">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>0 -0.0074500000000000052 0.033019999999999994</Translation>
+</Transform>
+</Instance>
+<Instance name="1x19 Position 2.54mm Pitch Female Header.STEP-1_4.STEP.STEP-1" uid="1x19 Position 2.54mm Pitch Female Header.STEP-1_4.STEP.STEP-1" grounded="true" entityUid="1x19 Position 2.54mm Pitch Female Header.STEP-1_4.STEP.STEP*:*Default">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>0 0 0</Translation>
+</Transform>
+</Instance>
+</Instance>
+<Instance name="KF128-3.5-6P.STEP_3.STEP.STEP-1" uid="KF128-3.5-6P.STEP_3.STEP.STEP-1" grounded="true" entityUid="KF128-3.5-6P.STEP_3.STEP.STEP*:*Default">
+<Transform>
+<Rotation>-0.99999999999999978 0 0 0 0 1 0 0.99999999999999978 0</Rotation>
+<Translation>0.022797499999999998 0.0015000000000000013 0.012249999999999997</Translation>
+</Transform>
+</Instance>
+<Instance name="KF128-3.5-5P.STEP_3.STEP.STEP-1" uid="KF128-3.5-5P.STEP_3.STEP.STEP-1" grounded="true" entityUid="KF128-3.5-5P.STEP_3.STEP.STEP*:*Default">
+<Transform>
+<Rotation>-0.99999999999999978 0 0 0 0 1 0 0.99999999999999978 0</Rotation>
+<Translation>0.022797499999999998 0.0015000000000000083 -0.015749999999999986</Translation>
+</Transform>
+</Instance>
+<Instance name="KF128-3.5-6P.STEP_3.STEP.STEP-2" uid="KF128-3.5-6P.STEP_3.STEP.STEP-2" grounded="true" entityUid="KF128-3.5-6P.STEP_3.STEP.STEP*:*Default">
+<Transform>
+<Rotation>0.99999999999999989 -1.6653345369377348e-16 0 0 1.2860390438010015e-16 1 -1.6653345369377348e-16 -0.99999999999999989 1.2860390438009998e-16</Rotation>
+<Translation>-0.022797499999999991 0.0015000000000000013 0.0052499999999999908</Translation>
+</Transform>
+</Instance>
+<Instance name="CIRCUIT BOARD.STEP_4.STEP.STEP-1" uid="CIRCUIT BOARD.STEP_4.STEP.STEP-1" grounded="true" entityUid="CIRCUIT BOARD.STEP_4.STEP.STEP*:*Default">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>0 0 0</Translation>
+</Transform>
+</Instance>
+<Instance name="KF128-3.5-2P.STEP_3.STEP.STEP-1" uid="KF128-3.5-2P.STEP_3.STEP.STEP-1" grounded="true" entityUid="KF128-3.5-2P.STEP_3.STEP.STEP*:*Default">
+<Transform>
+<Rotation>-0.99999999999999978 -9.9999999999999968e-16 0 0 0 1 -9.9999999999999968e-16 0.99999999999999978 0</Rotation>
+<Translation>0.022797499999999998 0.0015000000000000083 -0.0087499999999999939</Translation>
+</Transform>
+</Instance>
+<Instance name="KF128-3.5-2P.STEP_3.STEP.STEP-2" uid="KF128-3.5-2P.STEP_3.STEP.STEP-2" grounded="true" entityUid="KF128-3.5-2P.STEP_3.STEP.STEP*:*Default">
+<Transform>
+<Rotation>0.99999999999999989 -1.6653345369377348e-16 0 0 1.2860390438010015e-16 1 -1.6653345369377348e-16 -0.99999999999999989 1.2860390438009998e-16</Rotation>
+<Translation>-0.022797499999999991 0.0015000000000000013 0.026249999999999996</Translation>
+</Transform>
+</Instance>
+<Instance name="1x19 Position 2.54mm Pitch Female Header-1_4.STEP.STEP-3" uid="1x19 Position 2.54mm Pitch Female Header-1_4.STEP.STEP-3" grounded="true" entityUid="1x19 Position 2.54mm Pitch Female Header-1_4.STEP.STEP" rigid="true">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>0.012700000000000003 0.0057500000000000051 -0.022859999999999991</Translation>
+</Transform>
+<Instance name="Dupont Pin.STEP-0_4.STEP.STEP-2" uid="Dupont Pin.STEP-0_4.STEP.STEP-2" grounded="true" entityUid="Dupont Pin.STEP-0_4.STEP.STEP*:*Default">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>0 -0.0074499999999999983 0.010160000000000002</Translation>
+</Transform>
+</Instance>
+<Instance name="Dupont Pin.STEP-0_4.STEP.STEP-5" uid="Dupont Pin.STEP-0_4.STEP.STEP-5" grounded="true" entityUid="Dupont Pin.STEP-0_4.STEP.STEP*:*Default">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>0 -0.0074499999999999983 0.015240000000000004</Translation>
+</Transform>
+</Instance>
+<Instance name="Dupont Pin.STEP-0_4.STEP.STEP-1" uid="Dupont Pin.STEP-0_4.STEP.STEP-1" grounded="true" entityUid="Dupont Pin.STEP-0_4.STEP.STEP*:*Default">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>0 -0.0074499999999999983 0.0025400000000000006</Translation>
+</Transform>
+</Instance>
+<Instance name="Dupont Pin.STEP-0_4.STEP.STEP-4" uid="Dupont Pin.STEP-0_4.STEP.STEP-4" grounded="true" entityUid="Dupont Pin.STEP-0_4.STEP.STEP*:*Default">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>0 -0.0074500000000000052 0.022859999999999991</Translation>
+</Transform>
+</Instance>
+<Instance name="Dupont Pin.STEP-0_4.STEP.STEP-6" uid="Dupont Pin.STEP-0_4.STEP.STEP-6" grounded="true" entityUid="Dupont Pin.STEP-0_4.STEP.STEP*:*Default">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>0 -0.0074500000000000052 0.020320000000000005</Translation>
+</Transform>
+</Instance>
+<Instance name="Dupont Pin.STEP-0_4.STEP.STEP-3" uid="Dupont Pin.STEP-0_4.STEP.STEP-3" grounded="true" entityUid="Dupont Pin.STEP-0_4.STEP.STEP*:*Default">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>0 -0.0074499999999999983 0.012700000000000003</Translation>
+</Transform>
+</Instance>
+<Instance name="Dupont Pin.STEP-0_4.STEP.STEP-8" uid="Dupont Pin.STEP-0_4.STEP.STEP-8" grounded="true" entityUid="Dupont Pin.STEP-0_4.STEP.STEP*:*Default">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>0 -0.0074499999999999983 0.0050800000000000012</Translation>
+</Transform>
+</Instance>
+<Instance name="Dupont Pin.STEP-0_4.STEP.STEP-15" uid="Dupont Pin.STEP-0_4.STEP.STEP-15" grounded="true" entityUid="Dupont Pin.STEP-0_4.STEP.STEP*:*Default">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>0 -0.0074500000000000052 0.027939999999999993</Translation>
+</Transform>
+</Instance>
+<Instance name="Dupont Pin.STEP-0_4.STEP.STEP-9" uid="Dupont Pin.STEP-0_4.STEP.STEP-9" grounded="true" entityUid="Dupont Pin.STEP-0_4.STEP.STEP*:*Default">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>0 -0.0074499999999999983 0.01777999999999999</Translation>
+</Transform>
+</Instance>
+<Instance name="Dupont Pin.STEP-0_4.STEP.STEP-18" uid="Dupont Pin.STEP-0_4.STEP.STEP-18" grounded="true" entityUid="Dupont Pin.STEP-0_4.STEP.STEP*:*Default">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>0 -0.0074500000000000052 0.040639999999999996</Translation>
+</Transform>
+</Instance>
+<Instance name="Dupont Pin.STEP-0_4.STEP.STEP-19" uid="Dupont Pin.STEP-0_4.STEP.STEP-19" grounded="true" entityUid="Dupont Pin.STEP-0_4.STEP.STEP*:*Default">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>0 -0.0074499999999999983 0</Translation>
+</Transform>
+</Instance>
+<Instance name="Dupont Pin.STEP-0_4.STEP.STEP-10" uid="Dupont Pin.STEP-0_4.STEP.STEP-10" grounded="true" entityUid="Dupont Pin.STEP-0_4.STEP.STEP*:*Default">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>0 -0.0074500000000000052 0.043179999999999996</Translation>
+</Transform>
+</Instance>
+<Instance name="Dupont Pin.STEP-0_4.STEP.STEP-13" uid="Dupont Pin.STEP-0_4.STEP.STEP-13" grounded="true" entityUid="Dupont Pin.STEP-0_4.STEP.STEP*:*Default">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>0 -0.0074500000000000052 0.030479999999999993</Translation>
+</Transform>
+</Instance>
+<Instance name="Dupont Pin.STEP-0_4.STEP.STEP-11" uid="Dupont Pin.STEP-0_4.STEP.STEP-11" grounded="true" entityUid="Dupont Pin.STEP-0_4.STEP.STEP*:*Default">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>0 -0.0074500000000000052 0.038099999999999995</Translation>
+</Transform>
+</Instance>
+<Instance name="Dupont Pin.STEP-0_4.STEP.STEP-14" uid="Dupont Pin.STEP-0_4.STEP.STEP-14" grounded="true" entityUid="Dupont Pin.STEP-0_4.STEP.STEP*:*Default">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>0 -0.0074500000000000052 0.035559999999999994</Translation>
+</Transform>
+</Instance>
+<Instance name="Dupont Pin.STEP-0_4.STEP.STEP-7" uid="Dupont Pin.STEP-0_4.STEP.STEP-7" grounded="true" entityUid="Dupont Pin.STEP-0_4.STEP.STEP*:*Default">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>0 -0.0074499999999999983 0.0076200000000000018</Translation>
+</Transform>
+</Instance>
+<Instance name="Dupont Pin.STEP-0_4.STEP.STEP-12" uid="Dupont Pin.STEP-0_4.STEP.STEP-12" grounded="true" entityUid="Dupont Pin.STEP-0_4.STEP.STEP*:*Default">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>0 -0.0074499999999999983 0.045719999999999983</Translation>
+</Transform>
+</Instance>
+<Instance name="Dupont Pin.STEP-0_4.STEP.STEP-16" uid="Dupont Pin.STEP-0_4.STEP.STEP-16" grounded="true" entityUid="Dupont Pin.STEP-0_4.STEP.STEP*:*Default">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>0 -0.0074500000000000052 0.025399999999999992</Translation>
+</Transform>
+</Instance>
+<Instance name="Dupont Pin.STEP-0_4.STEP.STEP-17" uid="Dupont Pin.STEP-0_4.STEP.STEP-17" grounded="true" entityUid="Dupont Pin.STEP-0_4.STEP.STEP*:*Default">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>0 -0.0074500000000000052 0.033019999999999994</Translation>
+</Transform>
+</Instance>
+<Instance name="1x19 Position 2.54mm Pitch Female Header.STEP-1_4.STEP.STEP-1" uid="1x19 Position 2.54mm Pitch Female Header.STEP-1_4.STEP.STEP-1" grounded="true" entityUid="1x19 Position 2.54mm Pitch Female Header.STEP-1_4.STEP.STEP*:*Default">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>0 0 0</Translation>
+</Transform>
+</Instance>
+</Instance>
+<Instance name="KF128-3.5-5P.STEP_3.STEP.STEP-2" uid="KF128-3.5-5P.STEP_3.STEP.STEP-2" grounded="true" entityUid="KF128-3.5-5P.STEP_3.STEP.STEP*:*Default">
+<Transform>
+<Rotation>0.99999999999999989 -1.6653345369377348e-16 0 0 1.2860390438010015e-16 1 -1.6653345369377348e-16 -0.99999999999999989 1.2860390438009998e-16</Rotation>
+<Translation>-0.022797499999999984 0.0015000000000000013 -0.033250000000000002</Translation>
+</Transform>
+</Instance>
+<Instance name="KF128-3.5-6P.STEP_3.STEP.STEP-3" uid="KF128-3.5-6P.STEP_3.STEP.STEP-3" grounded="true" entityUid="KF128-3.5-6P.STEP_3.STEP.STEP*:*Default">
+<Transform>
+<Rotation>0.99999999999999989 -1.6653345369377348e-16 0 0 1.2860390438010015e-16 1 -1.6653345369377348e-16 -0.99999999999999989 1.2860390438009998e-16</Rotation>
+<Translation>-0.022797499999999991 0.0015000000000000013 -0.01575</Translation>
+</Transform>
+</Instance>
+<Instance name="KF128-3.5-6P.STEP_3.STEP.STEP-4" uid="KF128-3.5-6P.STEP_3.STEP.STEP-4" grounded="true" entityUid="KF128-3.5-6P.STEP_3.STEP.STEP*:*Default">
+<Transform>
+<Rotation>-0.99999999999999978 0 0 0 0 1 0 0.99999999999999978 0</Rotation>
+<Translation>0.022797499999999984 0.0015000000000000083 0.033249999999999988</Translation>
+</Transform>
+</Instance>
+</Instance>
+</Instance>
+<Instance name="Assem1^Chassis-2" uid="Assem1^Chassis-2" entityUid="Assem1^Chassis" rigid="true">
+<Transform>
+<Rotation>-1 -1.6653345369377343e-16 0 1.6653345369377343e-16 -1 0 0 0 1</Rotation>
+<Translation>0.034522804466349616 0.00019023129945016509 0.0053477927719479679</Translation>
+</Transform>
+<Instance name="motor_hub assem-1" uid="motor_hub assem-1" grounded="true" entityUid="motor_hub assem" rigid="true">
+<Transform>
+<Rotation>-2.2204460492503131e-16 0 1 1.0000000000000002 0 1.6653345369377348e-16 0 1 0</Rotation>
+<Translation>-0.066466249253944898 -0.0076558861960363813 0.016585737513498885</Translation>
+</Transform>
+<Instance name="Motor Hub-1" uid="Motor Hub-1" grounded="true" entityUid="Motor Hub*:*Default">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>0.0033744929129394868 0.010766469714553153 0.020494053720294503</Translation>
+</Transform>
+<VisualProperties>
+<Ambient r="0.75294117647058822" g="0.75294117647058822" b="0.75294117647058822" a="1"/>
+<Diffuse r="0.75294117647058822" g="0.75294117647058822" b="0.75294117647058822" a="1"/>
+<Specular r="0.75294117647058822" g="0.75294117647058822" b="0.75294117647058822" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Instance>
+<Instance name="jga25-371_12vdc_250rpm.stp-1" uid="jga25-371_12vdc_250rpm.stp-1" entityUid="jga25-371_12vdc_250rpm.stp*:*Default">
+<Transform>
+<Rotation>-1 0 2.0234970737437378e-16 -2.0234970737437378e-16 0 -1 0 -1 0</Rotation>
+<Translation>0.0033744929129394859 0.010766469714553153 0.041494053720294501</Translation>
+</Transform>
+<VisualProperties>
+<Ambient r="0.75294117647058822" g="0.75294117647058822" b="0.75294117647058822" a="1"/>
+<Diffuse r="0.75294117647058822" g="0.75294117647058822" b="0.75294117647058822" a="1"/>
+<Specular r="0.75294117647058822" g="0.75294117647058822" b="0.75294117647058822" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Instance>
+</Instance>
+</Instance>
+<Instance name="batteryCase18650x3.step-2" uid="batteryCase18650x3.step-2" entityUid="batteryCase18650x3.step" rigid="true">
+<Transform>
+<Rotation>-8.6042284408449632e-16 1 -9.0150264870514564e-16 -1 -8.6042284408449632e-16 0 0 9.0150264870514919e-16 0.99999999999999967</Rotation>
+<Translation>0.050499999999999816 0.065763314253774866 0.10600000000000012</Translation>
+</Transform>
+<Instance name="Positif3.step-1" uid="Positif3.step-1" grounded="true" entityUid="Positif3.step*:*Default">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>0 -0.040000000000000008 0</Translation>
+</Transform>
+</Instance>
+<Instance name="FilNoir.step-1" uid="FilNoir.step-1" grounded="true" entityUid="FilNoir.step*:*Default">
+<Transform>
+<Rotation>0 0 1 0 1 0 -1 0 0</Rotation>
+<Translation>0.035799999999999998 -0.0070000000000000062 0.0034999999999999892</Translation>
+</Transform>
+</Instance>
+<Instance name="Corps.step-1" uid="Corps.step-1" grounded="true" entityUid="Corps.step*:*Default">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>0 0 0</Translation>
+</Transform>
+</Instance>
+<Instance name="Positif1.step-1" uid="Positif1.step-1" grounded="true" entityUid="Positif1.step*:*Default">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>0.035899999999999994 0.019999999999999997 0.010999999999999982</Translation>
+</Transform>
+</Instance>
+<Instance name="Array.step-1" uid="Array.step-1" grounded="true" entityUid="Array.step" rigid="true">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>0 0 0</Translation>
+</Transform>
+<Instance name="rivet.step-4" uid="rivet.step-4" grounded="true" entityUid="rivet.step*:*Default">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>0.035900000000000001 -0.020000000000000004 0.010999999999999996</Translation>
+</Transform>
+</Instance>
+<Instance name="rivet.step-1" uid="rivet.step-1" grounded="true" entityUid="rivet.step*:*Default">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>-0.036900000000000002 -0.020000000000000004 0.010999999999999996</Translation>
+</Transform>
+</Instance>
+<Instance name="rivet.step-2" uid="rivet.step-2" grounded="true" entityUid="rivet.step*:*Default">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>-0.036900000000000002 0 0.010999999999999996</Translation>
+</Transform>
+</Instance>
+<Instance name="rivet.step-3" uid="rivet.step-3" grounded="true" entityUid="rivet.step*:*Default">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>-0.036900000000000002 0.020000000000000011 0.010999999999999982</Translation>
+</Transform>
+</Instance>
+<Instance name="rivet.step-5" uid="rivet.step-5" grounded="true" entityUid="rivet.step*:*Default">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>0.035899999999999994 0 0.010999999999999996</Translation>
+</Transform>
+</Instance>
+<Instance name="rivet.step-6" uid="rivet.step-6" grounded="true" entityUid="rivet.step*:*Default">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>0.035899999999999994 0.019999999999999997 0.010999999999999982</Translation>
+</Transform>
+</Instance>
+</Instance>
+<Instance name="FilNoirUnder001.step-1" uid="FilNoirUnder001.step-1" grounded="true" entityUid="FilNoirUnder001.step*:*Default">
+<Transform>
+<Rotation>0 0 -1 0 1 0 1 0 0</Rotation>
+<Translation>0.026300000000000004 0 0.0091999999999999998</Translation>
+</Transform>
+</Instance>
+<Instance name="Spring1.step-1" uid="Spring1.step-1" grounded="true" entityUid="Spring1.step*:*Default">
+<Transform>
+<Rotation>-1 0 0 0 -1 0 0 0 1</Rotation>
+<Translation>0 0.019999999999999997 0</Translation>
+</Transform>
+</Instance>
+<Instance name="Spring3.step-1" uid="Spring3.step-1" grounded="true" entityUid="Spring3.step*:*Default">
+<Transform>
+<Rotation>-1 0 0 0 -1 0 0 0 1</Rotation>
+<Translation>0 -0.02 0</Translation>
+</Transform>
+</Instance>
+<Instance name="Positif2.step-1" uid="Positif2.step-1" grounded="true" entityUid="Positif2.step*:*Default">
+<Transform>
+<Rotation>-1 0 0 0 -1 0 0 0 1</Rotation>
+<Translation>0 0.019999999999999997 0</Translation>
+</Transform>
+</Instance>
+<Instance name="FilRouge.step-1" uid="FilRouge.step-1" grounded="true" entityUid="FilRouge.step*:*Default">
+<Transform>
+<Rotation>0 0 1 0 1 0 -1 0 0</Rotation>
+<Translation>0.035799999999999998 -0.012800000000000006 0.0035000000000000031</Translation>
+</Transform>
+</Instance>
+<Instance name="FilNoirUnder.step-1" uid="FilNoirUnder.step-1" grounded="true" entityUid="FilNoirUnder.step*:*Default">
+<Transform>
+<Rotation>0 0.25881904510298492 0.96592582628894386 0 0.96592582628894386 -0.25881904510298492 -1 0 0</Rotation>
+<Translation>-0.034103527618040003 0.017613629669483995 0</Translation>
+</Transform>
+</Instance>
+</Instance>
+<Instance name="MPU_6050.step-1" uid="MPU_6050.step-1" entityUid="MPU_6050.step" rigid="true">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>0.0017088655738407548 0.0021914109870926832 0.060500000000000005</Translation>
+</Transform>
+<Instance name="pcb.step-1" uid="pcb.step-1" grounded="true" entityUid="pcb.step*:*Default">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>0 0 0</Translation>
+</Transform>
+</Instance>
+</Instance>
+<Instance name="Raspberry Pi 4 Model B.step-1" uid="Raspberry Pi 4 Model B.step-1" entityUid="Raspberry Pi 4 Model B.step" rigid="true">
+<Transform>
+<Rotation>-1.0000000000000002 0 -2.7755575615628914e-16 -2.7755575615628914e-16 0 1.0000000000000002 0 1 0</Rotation>
+<Translation>0.00099999999999995839 0.18817382970499236 0.10680000000000001</Translation>
+</Transform>
+<Instance name="Microphone Plug, RPi4ModelB.step-1" uid="Microphone Plug, RPi4ModelB.step-1" grounded="true" entityUid="Microphone Plug, RPi4ModelB.step*:*Default">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>0.011500000000000002 0.00079999999999999516 0.021650000000000003</Translation>
+</Transform>
+</Instance>
+<Instance name="Gigabit Ethernet Port, RPi4ModelB.step-1" uid="Gigabit Ethernet Port, RPi4ModelB.step-1" grounded="true" entityUid="Gigabit Ethernet Port, RPi4ModelB.step*:*Default">
+<Transform>
+<Rotation>0 0 1 0 1 0 -1 0 0</Rotation>
+<Translation>0.045500000000000006 0.0075500000000000012 -0.017750000000000044</Translation>
+</Transform>
+</Instance>
+<Instance name="2X USB3.0 PORTS, RPi4ModelB.step-1" uid="2X USB3.0 PORTS, RPi4ModelB.step-1" grounded="true" entityUid="2X USB3.0 PORTS, RPi4ModelB.step*:*Default">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>0.037070000000000006 0.00079999999999999516 0.0010000000000000009</Translation>
+</Transform>
+</Instance>
+<Instance name="Cypress CYW43455 Wireless Module Cover, RPi4ModelB.step-1" uid="Cypress CYW43455 Wireless Module Cover, RPi4ModelB.step-1" grounded="true" entityUid="Cypress CYW43455 Wireless Module Cover, RPi4ModelB.step*:*Default">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>-0.03050000000000001 0.00079999999999999516 -0.014500000000000013</Translation>
+</Transform>
+</Instance>
+<Instance name="Female Micro HDMI Connector, RPi4ModelB.step-1" uid="Female Micro HDMI Connector, RPi4ModelB.step-1" grounded="true" entityUid="Female Micro HDMI Connector, RPi4ModelB.step*:*Default">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>-0.0030000000000000014 0.00079999999999999516 0.027387500000000009</Translation>
+</Transform>
+</Instance>
+<Instance name="2.54 mm DUPONT MALE PIN HEADER, IO, 2X20, RPi4ModelB.step-1" uid="2.54 mm DUPONT MALE PIN HEADER, IO, 2X20, RPi4ModelB.step-1" grounded="true" entityUid="2.54 mm DUPONT MALE PIN HEADER, IO, 2X20, RPi4ModelB.step*:*Default">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>-0.010000000000000004 0.00079999999999999516 -0.024500000000000022</Translation>
+</Transform>
+</Instance>
+<Instance name="Camera Connector, RPi4ModelB.step-1" uid="Camera Connector, RPi4ModelB.step-1" grounded="true" entityUid="Camera Connector, RPi4ModelB.step*:*Default">
+<Transform>
+<Rotation>0 0 1 0 1 0 -1 0 0</Rotation>
+<Translation>0.0040000000000000018 0.00079999999999999516 0.016500000000000015</Translation>
+</Transform>
+</Instance>
+<Instance name="PCB, RPi4ModelB.step-1" uid="PCB, RPi4ModelB.step-1" grounded="true" entityUid="PCB, RPi4ModelB.step*:*Default">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>0 0 0</Translation>
+</Transform>
+</Instance>
+<Instance name="2.54 mm DUPONT MALE PIN HEADER, POE, 2X2, RPi4ModelB.step-1" uid="2.54 mm DUPONT MALE PIN HEADER, POE, 2X2, RPi4ModelB.step-1" grounded="true" entityUid="2.54 mm DUPONT MALE PIN HEADER, POE, 2X2, RPi4ModelB.step*:*Default">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>0.019000000000000006 0.00079999999999999516 -0.018360000000000043</Translation>
+</Transform>
+</Instance>
+<Instance name="Broadcom BCM2711B0 CPU, RPi4ModelB.step-1" uid="Broadcom BCM2711B0 CPU, RPi4ModelB.step-1" grounded="true" entityUid="Broadcom BCM2711B0 CPU, RPi4ModelB.step*:*Default">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>-0.013250000000000007 0.00079999999999999516 -0.0045000000000000318</Translation>
+</Transform>
+</Instance>
+<Instance name="Display Connector, RPi4ModelB.step-1" uid="Display Connector, RPi4ModelB.step-1" grounded="true" entityUid="Display Connector, RPi4ModelB.step*:*Default">
+<Transform>
+<Rotation>0 0 -1 0 1 0 1 0 0</Rotation>
+<Translation>-0.03850000000000002 0.00079999999999999516 0</Translation>
+</Transform>
+</Instance>
+<Instance name="Female USB Type C Connector, RPi4ModelB.step-1" uid="Female USB Type C Connector, RPi4ModelB.step-1" grounded="true" entityUid="Female USB Type C Connector, RPi4ModelB.step*:*Default">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>-0.031300000000000022 0.00079999999999999516 0.026541865900000017</Translation>
+</Transform>
+</Instance>
+<Instance name="91D77 D9WHV 778K, 4 GB LPDDR4 SDRAM, RPi4ModelB.step-1" uid="91D77 D9WHV 778K, 4 GB LPDDR4 SDRAM, RPi4ModelB.step-1" grounded="true" entityUid="91D77 D9WHV 778K, 4 GB LPDDR4 SDRAM, RPi4ModelB.step*:*Default">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>0.0022500000000000007 0.00079999999999999516 -0.0045000000000000318</Translation>
+</Transform>
+</Instance>
+<Instance name="2X USB2.0 PORTS, RPi4ModelB.step-1" uid="2X USB2.0 PORTS, RPi4ModelB.step-1" grounded="true" entityUid="2X USB2.0 PORTS, RPi4ModelB.step*:*Default">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>0.037065000000000015 0.0006499999999999978 0.018999999999999989</Translation>
+</Transform>
+</Instance>
+<Instance name="Broadcom BCM54213PE Gigabit Ethernet Transceiver, RPi4ModelB.step-1" uid="Broadcom BCM54213PE Gigabit Ethernet Transceiver, RPi4ModelB.step-1" grounded="true" entityUid="Broadcom BCM54213PE Gigabit Ethernet Transceiver, RPi4ModelB.step*:*Default">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>0.016500000000000004 0.00079999999999999516 -0.010000000000000037</Translation>
+</Transform>
+</Instance>
+<Instance name="MxL7704 Universal PMIC, RPi4ModelB.step-1" uid="MxL7704 Universal PMIC, RPi4ModelB.step-1" grounded="true" entityUid="MxL7704 Universal PMIC, RPi4ModelB.step*:*Default">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>-0.032500000000000015 0.00079999999999999516 0.016000000000000014</Translation>
+</Transform>
+</Instance>
+<Instance name="Female Micro HDMI Connector, RPi4ModelB.step-2" uid="Female Micro HDMI Connector, RPi4ModelB.step-2" grounded="true" entityUid="Female Micro HDMI Connector, RPi4ModelB.step*:*Default">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>-0.016500000000000008 0.00079999999999999516 0.027387500000000009</Translation>
+</Transform>
+</Instance>
+<Instance name="SD Card Slot, RPi4ModelB.step-1" uid="SD Card Slot, RPi4ModelB.step-1" grounded="true" entityUid="SD Card Slot, RPi4ModelB.step*:*Default">
+<Transform>
+<Rotation>0 0 -1 0 -1 0 -1 0 0</Rotation>
+<Translation>-0.035300000000000019 -0.00079999999999999516 0</Translation>
+</Transform>
+</Instance>
+<Instance name="VIA VL805 PCIe USB 3.0 controller, RPi4ModelB.step-1" uid="VIA VL805 PCIe USB 3.0 controller, RPi4ModelB.step-1" grounded="true" entityUid="VIA VL805 PCIe USB 3.0 controller, RPi4ModelB.step*:*Default">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>0.017500000000000009 0.00079999999999999516 0.0040000000000000036</Translation>
+</Transform>
+</Instance>
+</Instance>
+<Instance name="Caster Ball Wheel.STEP-1" uid="Caster Ball Wheel.STEP-1" entityUid="Caster Ball Wheel.STEP" rigid="true">
+<Transform>
+<Rotation>1.0000000000000002 0 -4.3715031594615539e-16 4.3715031594615539e-16 0 1.0000000000000002 0 -1 0</Rotation>
+<Translation>0 0.29499999999999998 0.015400000049999977</Translation>
+</Transform>
+<Instance name="Wheel&apos;&apos;s Body.STEP-1" uid="Wheel&apos;&apos;s Body.STEP-1" grounded="true" entityUid="Wheel&apos;&apos;s Body.STEP*:*Default">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>0 0 0</Translation>
+</Transform>
+</Instance>
+<Instance name="Ball.STEP-1" uid="Ball.STEP-1" grounded="true" entityUid="Ball.STEP*:*Default">
+<Transform>
+<Rotation>0.870425162611974 0.34884143462882133 0.34737543059062814 -0.36531453537423986 0.93068534293960592 -0.019237533149843375 -0.33000807041074293 -0.11015646110643615 0.93752878757949842</Rotation>
+<Translation>0 0.0086 0</Translation>
+</Transform>
+</Instance>
+</Instance>
+<Instance name="pcb&amp;bucks-1" uid="pcb&amp;bucks-1" entityUid="pcb&amp;bucks*:*Default">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>-0.12500000000000006 0.18341776899801154 0.057000000000000002</Translation>
+</Transform>
+</Instance>
+<Instance name="JACOBSPARTS-XL4015.step-1" uid="JACOBSPARTS-XL4015.step-1" entityUid="JACOBSPARTS-XL4015.step*:*Default">
+<Transform>
+<Rotation>-1.0000000000000002 0 0 0 -1.1838189206962504e-16 1.0000000000000002 0 1 1.1838189206962502e-16</Rotation>
+<Translation>-0.085249998000000063 0.21641776389801154 0.060000000000000005</Translation>
+</Transform>
+</Instance>
+<Instance name="Assem1^Chassis-1" uid="Assem1^Chassis-1" entityUid="Assem1^Chassis" rigid="true">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>-0.03452280446634963 0.0087530178656439021 0.0053477927719479679</Translation>
+</Transform>
+<Instance name="motor_hub assem-1" uid="motor_hub assem-1" grounded="true" entityUid="motor_hub assem" rigid="true">
+<Transform>
+<Rotation>-2.2204460492503131e-16 0 1 1.0000000000000002 0 1.6653345369377348e-16 0 1 0</Rotation>
+<Translation>-0.066466249253944898 -0.0076558861960363805 0.016585737513498889</Translation>
+</Transform>
+<Instance name="Motor Hub-1" uid="Motor Hub-1" grounded="true" entityUid="Motor Hub*:*Default">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>0.0033744929129394868 0.01076646971455315 0.020494053720294503</Translation>
+</Transform>
+<VisualProperties>
+<Ambient r="0.75294117647058822" g="0.75294117647058822" b="0.75294117647058822" a="1"/>
+<Diffuse r="0.75294117647058822" g="0.75294117647058822" b="0.75294117647058822" a="1"/>
+<Specular r="0.75294117647058822" g="0.75294117647058822" b="0.75294117647058822" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Instance>
+<Instance name="jga25-371_12vdc_250rpm.stp-1" uid="jga25-371_12vdc_250rpm.stp-1" entityUid="jga25-371_12vdc_250rpm.stp*:*Default">
+<Transform>
+<Rotation>-1 0 2.0234970737437378e-16 -2.0234970737437378e-16 0 -1 0 -1 0</Rotation>
+<Translation>0.0033744929129394851 0.01076646971455315 0.041494053720294501</Translation>
+</Transform>
+</Instance>
+</Instance>
+</Instance>
+<Instance name="XL4016.stp-1" uid="XL4016.stp-1" entityUid="XL4016.stp*:*Default">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>0.086999999999999952 0.21641776899801152 0.060000000000000005</Translation>
+</Transform>
+</Instance>
+<Instance name="batteryCase18650x3.step-1" uid="batteryCase18650x3.step-1" entityUid="batteryCase18650x3.step" rigid="true">
+<Transform>
+<Rotation>-1.5907414274707293e-15 1.0000000000000002 -9.4684256037046816e-16 -1 -1.5317608292875203e-15 0 0 1.1136851207409365e-15 1</Rotation>
+<Translation>-0.050500000000000198 0.065763314253774852 0.10600000000000005</Translation>
+</Transform>
+<Instance name="Positif3.step-1" uid="Positif3.step-1" grounded="true" entityUid="Positif3.step*:*Default">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>0 -0.039999999999999994 0</Translation>
+</Transform>
+</Instance>
+<Instance name="FilNoir.step-1" uid="FilNoir.step-1" grounded="true" entityUid="FilNoir.step*:*Default">
+<Transform>
+<Rotation>0 0 1 -1.6684256037046811e-16 1 0 -1 -1.6684256037046828e-16 0</Rotation>
+<Translation>0.035799999999999992 -0.0069999999999999993 0.0035000000000000031</Translation>
+</Transform>
+</Instance>
+<Instance name="Corps.step-1" uid="Corps.step-1" grounded="true" entityUid="Corps.step*:*Default">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>0 0 0</Translation>
+</Transform>
+</Instance>
+<Instance name="Positif1.step-1" uid="Positif1.step-1" grounded="true" entityUid="Positif1.step*:*Default">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>0.035899999999999994 0.020000000000000018 0.01100000000000001</Translation>
+</Transform>
+</Instance>
+<Instance name="Array.step-1" uid="Array.step-1" grounded="true" entityUid="Array.step" rigid="true">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>0 0 0</Translation>
+</Transform>
+<Instance name="rivet.step-4" uid="rivet.step-4" grounded="true" entityUid="rivet.step*:*Default">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>0.035900000000000001 -0.020000000000000004 0.01100000000000001</Translation>
+</Transform>
+</Instance>
+<Instance name="rivet.step-1" uid="rivet.step-1" grounded="true" entityUid="rivet.step*:*Default">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>-0.036900000000000002 -0.01999999999999999 0.01100000000000001</Translation>
+</Transform>
+</Instance>
+<Instance name="rivet.step-2" uid="rivet.step-2" grounded="true" entityUid="rivet.step*:*Default">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>-0.036900000000000002 0 0.010999999999999996</Translation>
+</Transform>
+</Instance>
+<Instance name="rivet.step-3" uid="rivet.step-3" grounded="true" entityUid="rivet.step*:*Default">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>-0.036900000000000016 0.020000000000000021 0.01100000000000001</Translation>
+</Transform>
+</Instance>
+<Instance name="rivet.step-5" uid="rivet.step-5" grounded="true" entityUid="rivet.step*:*Default">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>0.035900000000000001 0 0.010999999999999996</Translation>
+</Transform>
+</Instance>
+<Instance name="rivet.step-6" uid="rivet.step-6" grounded="true" entityUid="rivet.step*:*Default">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>0.035899999999999994 0.020000000000000018 0.01100000000000001</Translation>
+</Transform>
+</Instance>
+</Instance>
+<Instance name="FilNoirUnder001.step-1" uid="FilNoirUnder001.step-1" grounded="true" entityUid="FilNoirUnder001.step*:*Default">
+<Transform>
+<Rotation>0 0 -1 1.6684256037046811e-16 1 0 1 -1.6684256037046828e-16 0</Rotation>
+<Translation>0.026300000000000004 0 0.0091999999999999998</Translation>
+</Transform>
+</Instance>
+<Instance name="Spring1.step-1" uid="Spring1.step-1" grounded="true" entityUid="Spring1.step*:*Default">
+<Transform>
+<Rotation>-1 0 0 0 -1 -1.6684256037046804e-16 0 -1.6684256037046804e-16 1</Rotation>
+<Translation>0 0.020000000000000014 0</Translation>
+</Transform>
+</Instance>
+<Instance name="Spring3.step-1" uid="Spring3.step-1" grounded="true" entityUid="Spring3.step*:*Default">
+<Transform>
+<Rotation>-1 0 0 0 -1 -1.6684256037046804e-16 0 -1.6684256037046804e-16 1</Rotation>
+<Translation>0 -0.01999999999999999 0</Translation>
+</Transform>
+</Instance>
+<Instance name="Positif2.step-1" uid="Positif2.step-1" grounded="true" entityUid="Positif2.step*:*Default">
+<Transform>
+<Rotation>-1 0 0 0 -1 -1.6684256037046804e-16 0 -1.6684256037046804e-16 1</Rotation>
+<Translation>0 0.020000000000000014 0</Translation>
+</Transform>
+</Instance>
+<Instance name="FilRouge.step-1" uid="FilRouge.step-1" grounded="true" entityUid="FilRouge.step*:*Default">
+<Transform>
+<Rotation>0 0 1 -1.6684256037046811e-16 1 0 -1 -1.6684256037046828e-16 0</Rotation>
+<Translation>0.035799999999999998 -0.012799999999999992 0.0035000000000000031</Translation>
+</Transform>
+</Instance>
+<Instance name="FilNoirUnder.step-1" uid="FilNoirUnder.step-1" grounded="true" entityUid="FilNoirUnder.step*:*Default">
+<Transform>
+<Rotation>0 0.25881904510298481 0.96592582628894397 -1.6684256037046811e-16 0.96592582628894397 -0.25881904510298481 -1 -1.6075004506196489e-16 0</Rotation>
+<Translation>-0.034103527618040003 0.017613629669484016 0</Translation>
+</Transform>
+</Instance>
+</Instance>
+<Instance name="65mm??????-????68mm-1" uid="65mm??????-????68mm-1" entityUid="65mm??????-????68mm" rigid="true">
+<Transform>
+<Rotation>-0.99999999999999989 1.2514517088446577e-16 0 -1.2782914702295888e-16 -0.99478362539131371 0.10200754213936597 0 0.10200754213936597 0.9947836253913136</Rotation>
+<Translation>-0.10424500000000002 0.0044716245825467899 0.032700000000000028</Translation>
+</Transform>
+<Instance name="??-1" uid="??-1" entityUid="??*:*??">
+<Transform>
+<Rotation>0.99999999999999978 0 0 0 0.94451843703781246 0.3284584023824757 0 -0.3284584023824757 0.94451843703781224</Rotation>
+<Translation>0 0 0</Translation>
+</Transform>
+</Instance>
+<Instance name="????-1" uid="????-1" entityUid="????*:*??">
+<Transform>
+<Rotation>1 0 0 0 0.58799524222015764 0.80886438611578027 0 -0.80886438611578027 0.58799524222015764</Rotation>
+<Translation>0 0 0</Translation>
+</Transform>
+</Instance>
+<Instance name="3MM???-1" uid="3MM???-1" entityUid="3MM???*:*??">
+<Transform>
+<Rotation>0 0 -0.99999999999999967 0.80886438611578038 0.58799524222015753 0 0.58799524222015753 -0.80886438611578049 0</Rotation>
+<Translation>0 0 0</Translation>
+</Transform>
+</Instance>
+</Instance>
+<Instance name="Body7-5" uid="Body7-5" grounded="true" entityUid="Body7*:*Default">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>0.091000000000499737 -0.23605416727288611 -0.0014999999999999875</Translation>
+</Transform>
+</Instance>
+<Instance name="Body7-2" uid="Body7-2" grounded="true" entityUid="Body7*:*Default">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>0.091000000000499848 0.044000000000000011 -0.0014999999999999944</Translation>
+</Transform>
+</Instance>
+<Instance name="Body7-6" uid="Body7-6" grounded="true" entityUid="Body7*:*Default">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>0.0070000000004999362 -0.23605000000000001 -0.0014999999999999944</Translation>
+</Transform>
+</Instance>
+<Instance name="Body7-3" uid="Body7-3" grounded="true" entityUid="Body7*:*Default">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>0.12900000000049988 -0.081999999999999976 -0.0014999999999999979</Translation>
+</Transform>
+</Instance>
+<Instance name="Body7-4" uid="Body7-4" grounded="true" entityUid="Body7*:*Default">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>-0.030999999999500094 -0.082000000000000003 -0.0014999999999999918</Translation>
+</Transform>
+</Instance>
+<Instance name="Body48-2" uid="Body48-2" entityUid="Body48*:*Default">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>0.0035000000000000031 -0.21954581976891813 0.041599999950000022</Translation>
+</Transform>
+</Instance>
+<Instance name="65mm??????-????68mm-2" uid="65mm??????-????68mm-2" entityUid="65mm??????-????68mm" rigid="true">
+<Transform>
+<Rotation>1 0 0 0 -0.87217135619813846 0.48920049614396333 0 -0.48920049614396333 -0.87217135619813846</Rotation>
+<Translation>0.10424499999999998 0.0044716245825470362 0.032700000000000007</Translation>
+</Transform>
+<Instance name="??-1" uid="??-1" entityUid="??*:*??">
+<Transform>
+<Rotation>1 0 0 0 0.94451843703781235 0.32845840238247576 0 -0.32845840238247576 0.94451843703781235</Rotation>
+<Translation>0 0 0</Translation>
+</Transform>
+</Instance>
+<Instance name="????-1" uid="????-1" entityUid="????*:*??">
+<Transform>
+<Rotation>1 0 0 0 0.58799524222015764 0.80886438611578049 0 -0.80886438611578049 0.58799524222015764</Rotation>
+<Translation>0 0 0</Translation>
+</Transform>
+</Instance>
+<Instance name="3MM???-1" uid="3MM???-1" entityUid="3MM???*:*??">
+<Transform>
+<Rotation>0 0 -0.99999999999999989 0.80886438611578027 0.58799524222015731 0 0.58799524222015753 -0.80886438611578049 0</Rotation>
+<Translation>0 0 0</Translation>
+</Transform>
+</Instance>
+</Instance>
+<Instance name="vero board-1" uid="vero board-1" entityUid="vero board*:*Default">
+<Transform>
+<Rotation>0 1 0 -1 0 0 0 0 1</Rotation>
+<Translation>0 0.0044716245825470458 0.057000000000000002</Translation>
+</Transform>
+</Instance>
+</InstanceTree>
+<Constraints>
+<Coincident name="Coincident10">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Body47-1</Uid>
+</InstancePath>
+<Position>0 0 0.051999999999999998</Position>
+<Axis>0 0 -1</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Assem1^Chassis-1</Uid>
+<Uid>motor_hub assem-1</Uid>
+<Uid>Motor Hub-1</Uid>
+</InstancePath>
+<Position>0.030000000000000006 0.019299999999999998 0.085133185513491638</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Coincident name="Coincident14">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Body47-1</Uid>
+</InstancePath>
+<Position>0 0 0.051999999999999998</Position>
+<Axis>0 0 -1</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Assem1^Chassis-2</Uid>
+<Uid>motor_hub assem-1</Uid>
+<Uid>Motor Hub-1</Uid>
+</InstancePath>
+<Position>0.030000000000000009 0.019299999999999998 0.085133185513491638</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Coincident name="Coincident19">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Body48-1</Uid>
+</InstancePath>
+<Position>0 0.29499999999999998 0.01540000004999998</Position>
+<Axis>0 0 -1</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Caster Ball Wheel.STEP-1</Uid>
+<Uid>Wheel&apos;&apos;s Body.STEP-1</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+<Axis>0 -1 0</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Coincident name="Coincident22">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Body51-1</Uid>
+</InstancePath>
+<Position>0 0 0.109</Position>
+<Axis>0 0 1</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>batteryCase18650x3.step-1</Uid>
+<Uid>Corps.step-1</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+<Axis>2.4415744317574487e-15 0 -1</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Coincident name="Coincident24">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Body47-1</Uid>
+</InstancePath>
+<Position>0 0 0.057000000000000002</Position>
+<Axis>0 0 1</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>pcb&amp;bucks-1</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+<Axis>0 0 -1</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Coincident name="Coincident30">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>pcb&amp;bucks-1</Uid>
+</InstancePath>
+<Position>0 0 0.0030000000000000027</Position>
+<Axis>0 0 1</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>JACOBSPARTS-XL4015.step-1</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+<Axis>0 -1 0</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Coincident name="Coincident31">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>pcb&amp;bucks-1</Uid>
+</InstancePath>
+<Position>0 0 0.0030000000000000027</Position>
+<Axis>0 0 1</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>XL4016.stp-1</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+<Axis>0 0 -1</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Coincident name="Coincident33">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Body51-1</Uid>
+</InstancePath>
+<Position>0 0 0.109</Position>
+<Axis>0 0 1</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>batteryCase18650x3.step-2</Uid>
+<Uid>Corps.step-1</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+<Axis>2.440000000000003e-15 1.4999999999999692e-16 -0.99999999999999967</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Coincident name="Coincident34">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Body51-1</Uid>
+</InstancePath>
+<Position>0 0 0.109</Position>
+<Axis>0 0 1</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>batteryCase18650x3.step-1</Uid>
+<Uid>Corps.step-1</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+<Axis>2.4415744317574487e-15 0 -1</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Concentric name="Concentric9">
+<ConstraintGeometry geomType="circle">
+<InstancePath>
+<Uid>Body47-1</Uid>
+</InstancePath>
+<Position>0.074870000000000006 -0.018078375417452948 0.051999999999999998</Position>
+<Axis>0 0 1</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="circle">
+<InstancePath>
+<Uid>Assem1^Chassis-2</Uid>
+<Uid>motor_hub assem-1</Uid>
+<Uid>Motor Hub-1</Uid>
+</InstancePath>
+<Position>0.022550000000000008 0.015299999999999994 0.005625000000000005</Position>
+<Axis>0 -1 0</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Concentric name="Concentric14">
+<ConstraintGeometry geomType="circle">
+<InstancePath>
+<Uid>Body47-1</Uid>
+</InstancePath>
+<Position>0.064620000000000011 0.027021624582547053 0.051999999999999998</Position>
+<Axis>0 0 -1</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="circle">
+<InstancePath>
+<Uid>Assem1^Chassis-2</Uid>
+<Uid>motor_hub assem-1</Uid>
+<Uid>Motor Hub-1</Uid>
+</InstancePath>
+<Position>-0.022550000000000011 0.015299999999999994 0.015875</Position>
+<Axis>0 -1 0</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Concentric name="Concentric15">
+<ConstraintGeometry geomType="circle">
+<InstancePath>
+<Uid>Body47-1</Uid>
+</InstancePath>
+<Position>-0.064620000000000066 -0.018078375417452795 0.051999999999999998</Position>
+<Axis>0 0 -1</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="circle">
+<InstancePath>
+<Uid>Assem1^Chassis-1</Uid>
+<Uid>motor_hub assem-1</Uid>
+<Uid>Motor Hub-1</Uid>
+</InstancePath>
+<Position>-0.022550000000000011 0.015299999999999994 0.015875000000000014</Position>
+<Axis>0 -1 0</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Concentric name="Concentric16">
+<ConstraintGeometry geomType="circle">
+<InstancePath>
+<Uid>Body47-1</Uid>
+</InstancePath>
+<Position>-0.07486999999999995 0.02702162458254722 0.051999999999999998</Position>
+<Axis>0 0 1</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="circle">
+<InstancePath>
+<Uid>Assem1^Chassis-1</Uid>
+<Uid>motor_hub assem-1</Uid>
+<Uid>Motor Hub-1</Uid>
+</InstancePath>
+<Position>0.022550000000000008 0.015299999999999994 0.0056249999999999911</Position>
+<Axis>0 -1 0</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Concentric name="Concentric28">
+<ConstraintGeometry geomType="circle">
+<InstancePath>
+<Uid>pcb&amp;bucks-1</Uid>
+</InstancePath>
+<Position>0.0089999999999999941 0.049499999999999988 0.0030000000000000027</Position>
+<Axis>0 0 1</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>JACOBSPARTS-XL4015.step-1</Uid>
+</InstancePath>
+<Position>0.030750002000000026 0.0015240000000000045 0.016500005099999993</Position>
+<Axis>0 -1 0</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Concentric name="Concentric29">
+<ConstraintGeometry geomType="circle">
+<InstancePath>
+<Uid>pcb&amp;bucks-1</Uid>
+</InstancePath>
+<Position>0.24099999999999999 0.053499999999999992 0.0030000000000000027</Position>
+<Axis>0 0 1</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="circle">
+<InstancePath>
+<Uid>XL4016.stp-1</Uid>
+</InstancePath>
+<Position>0.028999999999999998 0.02049999999999999 0.0015999999999999973</Position>
+<Axis>0 0 -1</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Concentric name="Concentric34">
+<ConstraintGeometry geomType="circle">
+<InstancePath>
+<Uid>Body47-1</Uid>
+</InstancePath>
+<Position>-0.078 0.23441776899801151 0.051999999999999998</Position>
+<Axis>0 0 1</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="circle">
+<InstancePath>
+<Uid>pcb&amp;bucks-1</Uid>
+</InstancePath>
+<Position>0.046999999999999972 0.05099999999999999 0</Position>
+<Axis>0 0 1</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Concentric name="Concentric35">
+<ConstraintGeometry geomType="circle">
+<InstancePath>
+<Uid>Body47-1</Uid>
+</InstancePath>
+<Position>0.077999999999999972 0.23441776899801153 0.057000000000000002</Position>
+<Axis>0 0 -1</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="circle">
+<InstancePath>
+<Uid>pcb&amp;bucks-1</Uid>
+</InstancePath>
+<Position>0.20299999999999999 0.05099999999999999 0</Position>
+<Axis>0 0 1</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Coincident name="Coincident56">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Body47-1</Uid>
+</InstancePath>
+<Position>0 0 0.057000000000000002</Position>
+<Axis>0 0 1</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>DT-Y6593 AITRIP EPS32 38P DEVELOPMENT BOARD.STEP-1</Uid>
+<Uid>DT-Y6593 AITRIP EPS32 38P DEVELOPMENT BOARD old.STEP.STEP-1</Uid>
+<Uid>CIRCUIT BOARD.STEP_4.STEP.STEP-1</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+<Axis>0 -1 0</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Concentric name="Concentric36">
+<ConstraintGeometry geomType="circle">
+<InstancePath>
+<Uid>Body47-1</Uid>
+</InstancePath>
+<Position>0.10300000000000001 0.054883342713064776 0.057000000000000002</Position>
+<Axis>0 0 1</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="circle">
+<InstancePath>
+<Uid>DT-Y6593 AITRIP EPS32 38P DEVELOPMENT BOARD.STEP-1</Uid>
+<Uid>DT-Y6593 AITRIP EPS32 38P DEVELOPMENT BOARD old.STEP.STEP-1</Uid>
+<Uid>CIRCUIT BOARD.STEP_4.STEP.STEP-1</Uid>
+</InstancePath>
+<Position>0.028649999999999981 0.0015000000000000083 0.035899999999999987</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Concentric name="Concentric37">
+<ConstraintGeometry geomType="circle">
+<InstancePath>
+<Uid>Body47-1</Uid>
+</InstancePath>
+<Position>0.045700000000000018 0.12668334271306478 0.057000000000000002</Position>
+<Axis>0 0 1</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>DT-Y6593 AITRIP EPS32 38P DEVELOPMENT BOARD.STEP-1</Uid>
+<Uid>DT-Y6593 AITRIP EPS32 38P DEVELOPMENT BOARD old.STEP.STEP-1</Uid>
+<Uid>CIRCUIT BOARD.STEP_4.STEP.STEP-1</Uid>
+</InstancePath>
+<Position>-0.028649999999999988 0.0015000000000000013 -0.035900000000000001</Position>
+<Axis>0 -1 0</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Concentric name="Concentric40">
+<ConstraintGeometry geomType="circle">
+<InstancePath>
+<Uid>Body47-1</Uid>
+</InstancePath>
+<Position>-0.077999999999999972 0.1974177689980115 0.051999999999999998</Position>
+<Axis>0 0 -1</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="circle">
+<InstancePath>
+<Uid>pcb&amp;bucks-1</Uid>
+</InstancePath>
+<Position>0.046999999999999972 0.014000000000000012 0</Position>
+<Axis>0 0 1</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Concentric name="Concentric42">
+<ConstraintGeometry geomType="circle">
+<InstancePath>
+<Uid>Body48-1</Uid>
+</InstancePath>
+<Position>0.0195 0.29499999999999998 0.01540000004999998</Position>
+<Axis>0 6.9388939039072225e-16 1</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="circle">
+<InstancePath>
+<Uid>Caster Ball Wheel.STEP-1</Uid>
+<Uid>Wheel&apos;&apos;s Body.STEP-1</Uid>
+</InstancePath>
+<Position>0.019500000000000007 0.0005999999999999981 0</Position>
+<Axis>0 -1 0</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Concentric name="Concentric43">
+<ConstraintGeometry geomType="circle">
+<InstancePath>
+<Uid>Body48-1</Uid>
+</InstancePath>
+<Position>-0.0195 0.29499999999999998 0.01540000004999998</Position>
+<Axis>0 -6.9388939039072225e-16 -1</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="circle">
+<InstancePath>
+<Uid>Caster Ball Wheel.STEP-1</Uid>
+<Uid>Wheel&apos;&apos;s Body.STEP-1</Uid>
+</InstancePath>
+<Position>-0.019500000000000007 0.00039999999999999931 0</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Coincident name="Coincident57">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Body48-1</Uid>
+</InstancePath>
+<Position>0 0.29499999999999998 0.01540000004999998</Position>
+<Axis>0 0 -1</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Caster Ball Wheel.STEP-1</Uid>
+<Uid>Wheel&apos;&apos;s Body.STEP-1</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+<Axis>0 -1 0</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Concentric name="Concentric44">
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>Body51-1</Uid>
+</InstancePath>
+<Position>0.040000000000000133 0.16367382970499228 0.105</Position>
+<Axis>0 0 1</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>Raspberry Pi 4 Model B.step-1</Uid>
+<Uid>PCB, RPi4ModelB.step-1</Uid>
+</InstancePath>
+<Position>-0.039000000000000021 0.00079999999999999516 -0.024500000000000022</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Concentric name="Concentric45">
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>Body51-1</Uid>
+</InstancePath>
+<Position>-0.01799999999999987 0.2126738297049923 0.105</Position>
+<Axis>0 0 1</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="circle">
+<InstancePath>
+<Uid>Raspberry Pi 4 Model B.step-1</Uid>
+<Uid>PCB, RPi4ModelB.step-1</Uid>
+</InstancePath>
+<Position>0.019000000000000006 0.00078999999999999904 0.024499999999999994</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Coincident name="Coincident58">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Body51-1</Uid>
+</InstancePath>
+<Position>0 0 0.109</Position>
+<Axis>0 0 1</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Raspberry Pi 4 Model B.step-1</Uid>
+<Uid>PCB, RPi4ModelB.step-1</Uid>
+</InstancePath>
+<Position>0 -0.00079999999999999516 0</Position>
+<Axis>0 -1 0</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Concentric name="Concentric46">
+<ConstraintGeometry geomType="circle">
+<InstancePath>
+<Uid>Body51-1</Uid>
+</InstancePath>
+<Position>0.030499999999999999 0.06576331425377481 0.109</Position>
+<Axis>0 0 1</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="circle">
+<InstancePath>
+<Uid>batteryCase18650x3.step-2</Uid>
+<Uid>Corps.step-1</Uid>
+</InstancePath>
+<Position>0 -0.02 0.00079999999999999516</Position>
+<Axis>0 -7.800000000000035e-16 -0.99999999999999967</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Concentric name="Concentric47">
+<ConstraintGeometry geomType="circle">
+<InstancePath>
+<Uid>Body51-1</Uid>
+</InstancePath>
+<Position>0.070500000000000007 0.06576331425377481 0.109</Position>
+<Axis>0 0 1</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="circle">
+<InstancePath>
+<Uid>batteryCase18650x3.step-2</Uid>
+<Uid>Corps.step-1</Uid>
+</InstancePath>
+<Position>0 0.019999999999999997 0.00079999999999999516</Position>
+<Axis>4.3999999999999808e-16 1.3300000000000037e-15 0.99999999999999967</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Concentric name="Concentric48">
+<ConstraintGeometry geomType="circle">
+<InstancePath>
+<Uid>Body51-1</Uid>
+</InstancePath>
+<Position>-0.070500000000000035 0.06576331425377481 0.109</Position>
+<Axis>0 0 -1</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="circle">
+<InstancePath>
+<Uid>batteryCase18650x3.step-1</Uid>
+<Uid>Corps.step-1</Uid>
+</InstancePath>
+<Position>0 -0.01999999999999999 0.0020000000000000018</Position>
+<Axis>0 -9.4684256037046836e-16 -1</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Concentric name="Concentric49">
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>Body51-1</Uid>
+</InstancePath>
+<Position>-0.030500000000000027 0.06576331425377481 0.105</Position>
+<Axis>0 0 1</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="circle">
+<InstancePath>
+<Uid>batteryCase18650x3.step-1</Uid>
+<Uid>Corps.step-1</Uid>
+</InstancePath>
+<Position>0 0.020000000000000014 0.0020000000000000018</Position>
+<Axis>4.3842556824255133e-16 1.4968425603704684e-15 1</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Concentric name="Concentric50">
+<ConstraintGeometry geomType="circle">
+<InstancePath>
+<Uid>Body47-1</Uid>
+</InstancePath>
+<Position>-0.041999999999999989 0.26100000000000001 0.057000000000000002</Position>
+<Axis>0 0 1</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="circle">
+<InstancePath>
+<Uid>Body7-1</Uid>
+</InstancePath>
+<Position>-0.049000000000499901 0.21699999999999997 0.10349999999999999</Position>
+<Axis>0 0 1</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Coincident name="Coincident60">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Body7-1</Uid>
+</InstancePath>
+<Position>-0.049000000000272673 0.21699999999999997 0.10349999999999999</Position>
+<Axis>0 0 1</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Body47-1</Uid>
+</InstancePath>
+<Position>0 0 0.057000000000000002</Position>
+<Axis>0 0 1</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Coincident name="Coincident65">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Body47-1</Uid>
+</InstancePath>
+<Position>0 0 0.057000000000000002</Position>
+<Axis>0 0 1</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Body7-2</Uid>
+</InstancePath>
+<Position>-0.049000000000272673 0.217 0.058499999999999996</Position>
+<Axis>0 0 -1</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Concentric name="Concentric53">
+<ConstraintGeometry geomType="circle">
+<InstancePath>
+<Uid>Body47-1</Uid>
+</InstancePath>
+<Position>0.041999999999999961 0.26100000000000001 0.057000000000000002</Position>
+<Axis>0 0 -1</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="circle">
+<InstancePath>
+<Uid>Body7-2</Uid>
+</InstancePath>
+<Position>-0.049000000000499901 0.217 0.058499999999999996</Position>
+<Axis>0 1.3877801689401198e-15 1</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Concentric name="Concentric54">
+<ConstraintGeometry geomType="circle">
+<InstancePath>
+<Uid>Body51-1</Uid>
+</InstancePath>
+<Position>0.041999999999999975 0.26099999999999995 0.109</Position>
+<Axis>0 0 -1</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="circle">
+<InstancePath>
+<Uid>Body7-2</Uid>
+</InstancePath>
+<Position>-0.049000000000499901 0.217 0.10350000000000001</Position>
+<Axis>0 0 1</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Concentric name="Concentric55">
+<ConstraintGeometry geomType="circle">
+<InstancePath>
+<Uid>Body7-1</Uid>
+</InstancePath>
+<Position>-0.049000000000499901 0.21699999999999997 0.058499999999999996</Position>
+<Axis>0 1.3877801689401198e-15 1</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="circle">
+<InstancePath>
+<Uid>Body51-1</Uid>
+</InstancePath>
+<Position>-0.041999999999999975 0.26099999999999995 0.109</Position>
+<Axis>0 0 1</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Coincident name="Coincident66">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Body51-1</Uid>
+</InstancePath>
+<Position>0 0 0.105</Position>
+<Axis>0 0 -1</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="circle">
+<InstancePath>
+<Uid>Body7-2</Uid>
+</InstancePath>
+<Position>-0.049000000000499901 0.217 0.10350000000000001</Position>
+<Axis>0 0 1</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Coincident name="Coincident69">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Body47-1</Uid>
+</InstancePath>
+<Position>0 0 0.057000000000000002</Position>
+<Axis>0 0 1</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Body7-6</Uid>
+</InstancePath>
+<Position>-0.049000000000272673 0.217 0.058499999999999996</Position>
+<Axis>0 0 -1</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Concentric name="Concentric61">
+<ConstraintGeometry geomType="circle">
+<InstancePath>
+<Uid>Body47-1</Uid>
+</InstancePath>
+<Position>-0.041999999999999961 -0.019050000000000022 0.057000000000000002</Position>
+<Axis>0 0 -1</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="circle">
+<InstancePath>
+<Uid>Body7-6</Uid>
+</InstancePath>
+<Position>-0.049000000000499908 0.217 0.058499999999999996</Position>
+<Axis>0 1.3877801689401198e-15 1</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Coincident name="Coincident70">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Body51-1</Uid>
+</InstancePath>
+<Position>0 0 0.105</Position>
+<Axis>0 0 -1</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Body7-5</Uid>
+</InstancePath>
+<Position>-0.049000000000272673 0.217 0.10349999999999999</Position>
+<Axis>0 0 1</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Concentric name="Concentric66">
+<ConstraintGeometry geomType="circle">
+<InstancePath>
+<Uid>Body51-1</Uid>
+</InstancePath>
+<Position>0.04200000000000001 -0.019054167272886169 0.105</Position>
+<Axis>0 0 1</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="circle">
+<InstancePath>
+<Uid>Body7-5</Uid>
+</InstancePath>
+<Position>-0.049000000000499901 0.217 0.10349999999999999</Position>
+<Axis>0 0 1</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Parallel name="Parallel1">
+<ConstraintGeometry geomType="line">
+<InstancePath>
+<Uid>pcb&amp;bucks-1</Uid>
+</InstancePath>
+<Position>0 0.0050000000000000044 0.0030000000000000027</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="line">
+<InstancePath>
+<Uid>JACOBSPARTS-XL4015.step-1</Uid>
+</InstancePath>
+<Position>0.033655000000000018 0.0015239999999999976 0.019431000000000004</Position>
+<Axis>0 0 -1.0000000000000002</Axis>
+</ConstraintGeometry>
+</Parallel>
+<Parallel name="Parallel2">
+<ConstraintGeometry geomType="line">
+<InstancePath>
+<Uid>pcb&amp;bucks-1</Uid>
+</InstancePath>
+<Position>0.24999999999999994 0.0050000000000000044 0.0030000000000000027</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="line">
+<InstancePath>
+<Uid>XL4016.stp-1</Uid>
+</InstancePath>
+<Position>0.032000000000000001 -0.023499999999999993 0.0015000000000000013</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+</Parallel>
+<Coincident name="Coincident75">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Body47-1</Uid>
+</InstancePath>
+<Position>0 0 0.057000000000000002</Position>
+<Axis>0 0 1</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>vero board-1</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+<Axis>0 0 -1</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Concentric name="Concentric69">
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>Body47-1</Uid>
+</InstancePath>
+<Position>0.032000000000000028 -0.037528375417452964 0.047</Position>
+<Axis>0 0 1</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="circle">
+<InstancePath>
+<Uid>vero board-1</Uid>
+</InstancePath>
+<Position>0.04200000000000001 0.032000000000000001 0.0020000000000000018</Position>
+<Axis>0 0 1</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Concentric name="Concentric70">
+<ConstraintGeometry geomType="circle">
+<InstancePath>
+<Uid>Body47-1</Uid>
+</InstancePath>
+<Position>-0.031999999999999973 0.046471624582547041 0.057000000000000002</Position>
+<Axis>0 0 1</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="circle">
+<InstancePath>
+<Uid>vero board-1</Uid>
+</InstancePath>
+<Position>-0.041999999999999996 -0.032000000000000001 0.0020000000000000018</Position>
+<Axis>0 0 1</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Coincident name="Coincident78">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>MPU_6050.step-1</Uid>
+<Uid>pcb.step-1</Uid>
+</InstancePath>
+<Position>0 0 -0.0015000000000000013</Position>
+<Axis>0 0 -1</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>vero board-1</Uid>
+</InstancePath>
+<Position>0 0 0.0020000000000000018</Position>
+<Axis>0 0 1</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Distance name="Distance3">
+<ConstraintGeometry geomType="line">
+<InstancePath>
+<Uid>MPU_6050.step-1</Uid>
+<Uid>pcb.step-1</Uid>
+</InstancePath>
+<Position>-0.01025 -0.0080000000000000002 0</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="line">
+<InstancePath>
+<Uid>vero board-1</Uid>
+</InstancePath>
+<Position>-0.037499999999999936 -0.036190476190476197 0.0020000000000000018</Position>
+<Axis>1 0 0</Axis>
+</ConstraintGeometry>
+</Distance>
+<Distance name="Distance4">
+<ConstraintGeometry geomType="line">
+<InstancePath>
+<Uid>MPU_6050.step-1</Uid>
+<Uid>pcb.step-1</Uid>
+</InstancePath>
+<Position>0.01025 -0.0080000000000000002 0</Position>
+<Axis>-1 0 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="line">
+<InstancePath>
+<Uid>vero board-1</Uid>
+</InstancePath>
+<Position>0.047499999999999994 -0.026190476190476125 0.0020000000000000018</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+</Distance>
+<Concentric name="Concentric71">
+<ConstraintGeometry geomType="circle">
+<InstancePath>
+<Uid>Body47-1</Uid>
+</InstancePath>
+<Position>-0.015999999999999997 0.075454180231081872 0.057000000000000002</Position>
+<Axis>0 0 -1</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>Body48-2</Uid>
+</InstancePath>
+<Position>-0.0195 0.29499999999999998 0.01540000004999998</Position>
+<Axis>0 6.9388939039072225e-16 1</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Parallel name="Parallel7">
+<ConstraintGeometry geomType="line">
+<InstancePath>
+<Uid>Body47-1</Uid>
+</InstancePath>
+<Position>-0.125 0.24841776899801152 0.057000000000000002</Position>
+<Axis>0 -1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="line">
+<InstancePath>
+<Uid>Body48-2</Uid>
+</InstancePath>
+<Position>-0.028000000000000001 0.3085 0.020599999949999975</Position>
+<Axis>0 -1 0</Axis>
+</ConstraintGeometry>
+</Parallel>
+<Coincident name="Coincident83">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Body47-1</Uid>
+</InstancePath>
+<Position>0 0 0.057000000000000002</Position>
+<Axis>0 0 1</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Body48-2</Uid>
+</InstancePath>
+<Position>0 0.29499999999999998 0.01540000004999998</Position>
+<Axis>0 0 -1</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Concentric name="Concentric72">
+<ConstraintGeometry geomType="circle">
+<InstancePath>
+<Uid>Body47-1</Uid>
+</InstancePath>
+<Position>0.077999999999999972 0.19741776899801153 0.052000000000000005</Position>
+<Axis>0 0 1</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="circle">
+<InstancePath>
+<Uid>pcb&amp;bucks-1</Uid>
+</InstancePath>
+<Position>0.20299999999999999 0.014000000000000012 0.0030000000000000027</Position>
+<Axis>0 0 1</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Concentric name="Concentric73">
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>Body47-1</Uid>
+</InstancePath>
+<Position>-0.080000000000000002 0.13499999999999998 0.051999999999999998</Position>
+<Axis>0 0 1</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="circle">
+<InstancePath>
+<Uid>Body7-4</Uid>
+</InstancePath>
+<Position>-0.049000000000499894 0.21700000000000003 0.058499999999999996</Position>
+<Axis>0 1.3877801689401198e-15 1</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Coincident name="Coincident84">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Body47-1</Uid>
+</InstancePath>
+<Position>0 0 0.057000000000000002</Position>
+<Axis>0 0 1</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Body7-4</Uid>
+</InstancePath>
+<Position>-0.049000000000272673 0.21700000000000003 0.058499999999999996</Position>
+<Axis>0 0 -1</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Concentric name="Concentric74">
+<ConstraintGeometry geomType="circle">
+<InstancePath>
+<Uid>Body47-1</Uid>
+</InstancePath>
+<Position>0.080000000000000002 0.13500000000000001 0.057000000000000002</Position>
+<Axis>0 0 -1</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="circle">
+<InstancePath>
+<Uid>Body7-3</Uid>
+</InstancePath>
+<Position>-0.049000000000499894 0.21699999999999997 0.058499999999999996</Position>
+<Axis>0 1.3877801689401198e-15 1</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Coincident name="Coincident85">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Body47-1</Uid>
+</InstancePath>
+<Position>0 0 0.057000000000000002</Position>
+<Axis>0 0 1</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Body7-3</Uid>
+</InstancePath>
+<Position>-0.049000000000272673 0.21699999999999997 0.058499999999999996</Position>
+<Axis>0 0 -1</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Concentric name="Concentric75">
+<ConstraintGeometry geomType="circle">
+<InstancePath>
+<Uid>Body51-1</Uid>
+</InstancePath>
+<Position>0.079999999999999988 0.13499999999999998 0.109</Position>
+<Axis>0 0 -1</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="circle">
+<InstancePath>
+<Uid>Body7-3</Uid>
+</InstancePath>
+<Position>-0.049000000000499894 0.21699999999999997 0.10349999999999999</Position>
+<Axis>0 0 1</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Concentric name="Concentric76">
+<ConstraintGeometry geomType="circle">
+<InstancePath>
+<Uid>Body51-1</Uid>
+</InstancePath>
+<Position>-0.079999999999999988 0.13499999999999998 0.109</Position>
+<Axis>0 0 1</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="circle">
+<InstancePath>
+<Uid>Body7-4</Uid>
+</InstancePath>
+<Position>-0.049000000000499894 0.21700000000000003 0.10349999999999999</Position>
+<Axis>0 0 1</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Coincident name="Coincident86">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Assem2^Chassis-1</Uid>
+<Uid>Body36-1</Uid>
+</InstancePath>
+<Position>0 0.26500000000000001 0.109</Position>
+<Axis>0 0 -1</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Body51-1</Uid>
+</InstancePath>
+<Position>0 0 0.109</Position>
+<Axis>0 0 1</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Distance name="Distance5">
+<ConstraintGeometry geomType="line">
+<InstancePath>
+<Uid>Assem2^Chassis-1</Uid>
+<Uid>Body36-1</Uid>
+</InstancePath>
+<Position>0.022499999999999999 0.2555 0.113</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="line">
+<InstancePath>
+<Uid>Body51-1</Uid>
+</InstancePath>
+<Position>0.10100000000000001 0.045487467293093796 0.109</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+</Distance>
+<Distance name="Distance8">
+<ConstraintGeometry geomType="line">
+<InstancePath>
+<Uid>Body51-1</Uid>
+</InstancePath>
+<Position>0.0094999999999999998 0.24349999999999999 0.109</Position>
+<Axis>-1 0 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="line">
+<InstancePath>
+<Uid>Assem2^Chassis-1</Uid>
+<Uid>Body36-1</Uid>
+</InstancePath>
+<Position>-0.017500000000000002 0.2505 0.113</Position>
+<Axis>1 0 0</Axis>
+</ConstraintGeometry>
+</Distance>
+<Concentric name="Concentric77">
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>Assem1^Chassis-2</Uid>
+<Uid>motor_hub assem-1</Uid>
+<Uid>jga25-371_12vdc_250rpm.stp-1</Uid>
+</InstancePath>
+<Position>0 0.0235 0</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="circle">
+<InstancePath>
+<Uid>65mm??????-????68mm-2</Uid>
+<Uid>3MM???-1</Uid>
+</InstancePath>
+<Position>0 0 0.018249999999999988</Position>
+<Axis>0 0 0.99999999999999989</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Distance name="Distance9">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Assem1^Chassis-2</Uid>
+<Uid>motor_hub assem-1</Uid>
+<Uid>Motor Hub-1</Uid>
+</InstancePath>
+<Position>0 0 -0.0035000000000000031</Position>
+<Axis>0 0 -1</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>65mm??????-????68mm-2</Uid>
+<Uid>3MM???-1</Uid>
+</InstancePath>
+<Position>0.0068127331764375847 0 0.018249999999999988</Position>
+<Axis>0 0 0.99999999999999989</Axis>
+</ConstraintGeometry>
+</Distance>
+<Concentric name="Concentric78">
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>Assem1^Chassis-1</Uid>
+<Uid>motor_hub assem-1</Uid>
+<Uid>jga25-371_12vdc_250rpm.stp-1</Uid>
+</InstancePath>
+<Position>0 0.0235 0</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="circle">
+<InstancePath>
+<Uid>65mm??????-????68mm-1</Uid>
+<Uid>3MM???-1</Uid>
+</InstancePath>
+<Position>0 0 0.018249999999999988</Position>
+<Axis>0 0 0.99999999999999978</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Distance name="Distance10">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>65mm??????-????68mm-1</Uid>
+<Uid>3MM???-1</Uid>
+</InstancePath>
+<Position>0.0068127331764375812 0 0.018249999999999988</Position>
+<Axis>0 0 0.99999999999999978</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Assem1^Chassis-1</Uid>
+<Uid>motor_hub assem-1</Uid>
+<Uid>Motor Hub-1</Uid>
+</InstancePath>
+<Position>0 0 -0.0035000000000000031</Position>
+<Axis>0 0 -1</Axis>
+</ConstraintGeometry>
+</Distance>
+</Constraints>
+</RootAssembly>
+<Assemblies>
+<Assembly name="Assem2^Chassis" uid="Assem2^Chassis" version="102">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<AssemblyFile name="Chassis.SLDASM" type="SolidWorks Assembly"/>
+</Assembly>
+<Assembly name="DT-Y6593 AITRIP EPS32 38P DEVELOPMENT BOARD.STEP" uid="DT-Y6593 AITRIP EPS32 38P DEVELOPMENT BOARD.STEP" version="102">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<AssemblyFile name="DT-Y6593 AITRIP EPS32 38P DEVELOPMENT BOARD.STEP.SLDASM" type="SolidWorks Assembly"/>
+</Assembly>
+<Assembly name="DT-Y6593 AITRIP EPS32 38P DEVELOPMENT BOARD old.STEP.STEP" uid="DT-Y6593 AITRIP EPS32 38P DEVELOPMENT BOARD old.STEP.STEP" version="102">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<AssemblyFile name="DT-Y6593 AITRIP EPS32 38P DEVELOPMENT BOARD old.STEP.STEP.SLDASM" type="SolidWorks Assembly"/>
+</Assembly>
+<Assembly name="1x19 Position 2.54mm Pitch Female Header-1_4.STEP.STEP" uid="1x19 Position 2.54mm Pitch Female Header-1_4.STEP.STEP" version="102">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<AssemblyFile name="1x19 Position 2.54mm Pitch Female Header-1_4.STEP.STEP.SLDASM" type="SolidWorks Assembly"/>
+</Assembly>
+<Assembly name="1x19 Position 2.54mm Pitch Female Header_4.STEP.STEP" uid="1x19 Position 2.54mm Pitch Female Header_4.STEP.STEP" version="102">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<AssemblyFile name="1x19 Position 2.54mm Pitch Female Header_4.STEP.STEP.SLDASM" type="SolidWorks Assembly"/>
+</Assembly>
+<Assembly name="Assem1^Chassis" uid="Assem1^Chassis" version="111">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<AssemblyFile name="Chassis.SLDASM" type="SolidWorks Assembly"/>
+</Assembly>
+<Assembly name="motor_hub assem" uid="motor_hub assem" version="154">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<AssemblyFile name="motor_hub assem.SLDASM" type="SolidWorks Assembly"/>
+</Assembly>
+<Assembly name="batteryCase18650x3.step" uid="batteryCase18650x3.step" version="102">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<AssemblyFile name="batteryCase18650x3.step.SLDASM" type="SolidWorks Assembly"/>
+</Assembly>
+<Assembly name="Array.step" uid="Array.step" version="102">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<AssemblyFile name="Array.step.SLDASM" type="SolidWorks Assembly"/>
+</Assembly>
+<Assembly name="MPU_6050.step" uid="MPU_6050.step" version="102">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<AssemblyFile name="MPU_6050.step.SLDASM" type="SolidWorks Assembly"/>
+</Assembly>
+<Assembly name="Raspberry Pi 4 Model B.step" uid="Raspberry Pi 4 Model B.step" version="102">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<AssemblyFile name="Raspberry Pi 4 Model B.step.SLDASM" type="SolidWorks Assembly"/>
+</Assembly>
+<Assembly name="Caster Ball Wheel.STEP" uid="Caster Ball Wheel.STEP" version="102">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<AssemblyFile name="Caster Ball Wheel.STEP.SLDASM" type="SolidWorks Assembly"/>
+</Assembly>
+<Assembly name="65mm??????-????68mm" uid="65mm??????-????68mm" version="151">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<AssemblyFile name="65mm??????-????68mm.SLDASM" type="SolidWorks Assembly"/>
+</Assembly>
+</Assemblies>
+<Parts>
+<Part name="1x19 Position 2.54mm Pitch Female Header.STEP-1_4.STEP.STEP" uid="1x19 Position 2.54mm Pitch Female Header.STEP-1_4.STEP.STEP*:*Default" version="102">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="1x19 Position 2.54mm Pitch Female Header.STEP-1_4.STEP.STEP.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>0.00094515626666666699</Mass>
+<CenterOfMass>0 -2.0902307230465306e-05 0.022860000000000005</CenterOfMass>
+<Inertia>1.8910390034670674e-07 1.8400272886368024e-07 6.1707952459064903e-09 0 0 0</Inertia>
+</MassProperties>
+<GeometryFile name="1x19 Position 2.54mm Pitch Female Header.STEP-1_4.STEP.STEP_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.25098039215686274" g="0.25098039215686274" b="0.25098039215686274" a="1"/>
+<Diffuse r="0.25098039215686274" g="0.25098039215686274" b="0.25098039215686274" a="1"/>
+<Specular r="0.12549019607843137" g="0.12549019607843137" b="0.12549019607843137" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="1x19 Position 2.54mm Pitch Female Header.STEP_4.STEP.STEP" uid="1x19 Position 2.54mm Pitch Female Header.STEP_4.STEP.STEP*:*Default" version="102">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="1x19 Position 2.54mm Pitch Female Header.STEP_4.STEP.STEP.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>0.00094515626666666667</Mass>
+<CenterOfMass>0 -2.0902307230465092e-05 0.022860000000000005</CenterOfMass>
+<Inertia>1.8910390034670671e-07 1.8400272886368022e-07 6.1707952459064961e-09 0 0 0</Inertia>
+</MassProperties>
+<GeometryFile name="1x19 Position 2.54mm Pitch Female Header.STEP_4.STEP.STEP_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.25098039215686274" g="0.25098039215686274" b="0.25098039215686274" a="1"/>
+<Diffuse r="0.25098039215686274" g="0.25098039215686274" b="0.25098039215686274" a="1"/>
+<Specular r="0.12549019607843137" g="0.12549019607843137" b="0.12549019607843137" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="2.54 mm DUPONT MALE PIN HEADER, IO, 2X20, RPi4ModelB.step" uid="2.54 mm DUPONT MALE PIN HEADER, IO, 2X20, RPi4ModelB.step*:*Default" version="102">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="2.54 mm DUPONT MALE PIN HEADER, IO, 2X20, RPi4ModelB.step.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>0.00067829577868220995</Mass>
+<CenterOfMass>0 0.0017499183259165804 0</CenterOfMass>
+<Inertia>3.6118654685858575e-09 1.468010519684652e-07 1.47697401043809e-07 0 0 0</Inertia>
+</MassProperties>
+<GeometryFile name="2.54 mm DUPONT MALE PIN HEADER- IO- 2X20- RPi4ModelB.step_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.6470588235294118" g="0.51764705882352935" b="0" a="1"/>
+<Diffuse r="0.6470588235294118" g="0.51764705882352935" b="0" a="1"/>
+<Specular r="0.3235294117647059" g="0.25882352941176467" b="0" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="2.54 mm DUPONT MALE PIN HEADER, POE, 2X2, RPi4ModelB.step" uid="2.54 mm DUPONT MALE PIN HEADER, POE, 2X2, RPi4ModelB.step*:*Default" version="102">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="2.54 mm DUPONT MALE PIN HEADER, POE, 2X2, RPi4ModelB.step.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>6.7109577868220733e-05</Mass>
+<CenterOfMass>0 0.0017552818106246284 0</CenterOfMass>
+<Inertia>3.606104751200235e-10 2.6837904188419767e-10 3.5747627768002346e-10 0 0 0</Inertia>
+</MassProperties>
+<GeometryFile name="2.54 mm DUPONT MALE PIN HEADER- POE- 2X2- RPi4ModelB.step_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.6470588235294118" g="0.51764705882352935" b="0" a="1"/>
+<Diffuse r="0.6470588235294118" g="0.51764705882352935" b="0" a="1"/>
+<Specular r="0.3235294117647059" g="0.25882352941176467" b="0" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="2X USB2.0 PORTS, RPi4ModelB.step" uid="2X USB2.0 PORTS, RPi4ModelB.step*:*Default" version="102">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="2X USB2.0 PORTS, RPi4ModelB.step.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>0.0026462649091771122</Mass>
+<CenterOfMass>-0.0013423266164281089 0.0080406439926536191 -3.8121568387251453e-05</CenterOfMass>
+<Inertia>9.0235957911127749e-08 9.7598186727204279e-08 1.0808320106268477e-07 5.9940228276801223e-11 2.5308528428675332e-10 -7.8424472470941541e-10</Inertia>
+</MassProperties>
+<GeometryFile name="2X USB2.0 PORTS- RPi4ModelB.step_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.89411764705882346" g="0.89411764705882346" b="0.89411764705882346" a="1"/>
+<Diffuse r="0.89411764705882346" g="0.89411764705882346" b="0.89411764705882346" a="1"/>
+<Specular r="0.44705882352941173" g="0.44705882352941173" b="0.44705882352941173" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="2X USB3.0 PORTS, RPi4ModelB.step" uid="2X USB3.0 PORTS, RPi4ModelB.step*:*Default" version="102">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="2X USB3.0 PORTS, RPi4ModelB.step.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>0.0024523294676302185</Mass>
+<CenterOfMass>-0.0013402760276777189 0.0081434031665259966 7.0291754112275103e-07</CenterOfMass>
+<Inertia>7.8052415144669415e-08 9.0649552224022054e-08 9.9074236499368631e-08 1.0077004436787793e-11 1.3773351544733288e-11 -3.4880742801396785e-09</Inertia>
+</MassProperties>
+<GeometryFile name="2X USB3.0 PORTS- RPi4ModelB.step_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.89411764705882346" g="0.89411764705882346" b="0.89411764705882346" a="1"/>
+<Diffuse r="0.89411764705882346" g="0.89411764705882346" b="0.89411764705882346" a="1"/>
+<Specular r="0.44705882352941173" g="0.44705882352941173" b="0.44705882352941173" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="3MM???" uid="3MM???*:*??" version="196">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="3MM???.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>0.0017925778030323167</Mass>
+<CenterOfMass>-2.7564360302847656e-10 -9.1920749613696118e-10 0.0085970694672858998</CenterOfMass>
+<Inertia>6.8003393327450867e-08 6.8997035476049179e-08 3.4228121074493553e-08 -3.5539995778382649e-14 1.6256000873066293e-14 -2.9351234120677115e-14</Inertia>
+</MassProperties>
+<GeometryFile name="3MM???_??_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="1" g="0.87450980392156863" b="0.49803921568627452" a="1"/>
+<Diffuse r="1" g="0.87450980392156863" b="0.49803921568627452" a="1"/>
+<Specular r="0.88" g="0.76956862745098042" b="0.43827450980392157" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.20999999999999999</Shininess>
+</VisualProperties>
+</Part>
+<Part name="91D77 D9WHV 778K, 4 GB LPDDR4 SDRAM, RPi4ModelB.step" uid="91D77 D9WHV 778K, 4 GB LPDDR4 SDRAM, RPi4ModelB.step*:*Default" version="102">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="91D77 D9WHV 778K, 4 GB LPDDR4 SDRAM, RPi4ModelB.step.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>0.000115950354968899</Mass>
+<CenterOfMass>-4.0208665958003638e-07 0.0003998307437482668 1.0029822058116627e-06</CenterOfMass>
+<Inertia>2.0380662972625647e-09 2.9984470057807434e-09 9.7273852301131847e-10 -4.5989805053938035e-14 -1.6872306007021396e-13 1.8434316716432679e-14</Inertia>
+</MassProperties>
+<GeometryFile name="91D77 D9WHV 778K- 4 GB LPDDR4 SDRAM- RPi4ModelB.step_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.89411764705882346" g="0.89411764705882346" b="0.89411764705882346" a="1"/>
+<Diffuse r="0.89411764705882346" g="0.89411764705882346" b="0.89411764705882346" a="1"/>
+<Specular r="0.44705882352941173" g="0.44705882352941173" b="0.44705882352941173" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="??" uid="??*:*??" version="227">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="??.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>0.021825081110672068</Mass>
+<CenterOfMass>-4.096319927582677e-10 0 5.480231207144771e-11</CenterOfMass>
+<Inertia>2.0095369664330545e-05 1.1781146639524833e-05 1.1781146636929014e-05 0 0 2.7139734518183535e-15</Inertia>
+</MassProperties>
+<GeometryFile name="??_??_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.33333333333333331" g="0.33333333333333331" b="0.33333333333333331" a="1"/>
+<Diffuse r="0.33333333333333331" g="0.33333333333333331" b="0.33333333333333331" a="1"/>
+<Specular r="0.29333333333333333" g="0.29333333333333333" b="0.29333333333333333" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.20999999999999999</Shininess>
+</VisualProperties>
+</Part>
+<Part name="????" uid="????*:*??" version="249">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="????.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>0.011557051149565244</Mass>
+<CenterOfMass>0.0012119692853164621 0 0</CenterOfMass>
+<Inertia>5.6561905186151491e-06 3.3874309360562692e-06 3.3874309360563344e-06 0 0 0</Inertia>
+</MassProperties>
+<GeometryFile name="????_??_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0" g="0.71764705882352942" b="0.96862745098039216" a="1"/>
+<Diffuse r="0" g="0.71764705882352942" b="0.96862745098039216" a="1"/>
+<Specular r="0" g="0.63152941176470589" b="0.85239215686274505" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.20999999999999999</Shininess>
+</VisualProperties>
+</Part>
+<Part name="Ball.STEP" uid="Ball.STEP*:*Default" version="102">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="Ball.STEP.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>0.0014367550402417323</Mass>
+<CenterOfMass>0 0 0</CenterOfMass>
+<Inertia>2.8160398788737956e-08 2.8160398788737956e-08 2.8160398788737956e-08 0 0 0</Inertia>
+</MassProperties>
+<GeometryFile name="Ball.STEP_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.89803921568627454" g="0.92156862745098034" b="0.92941176470588238" a="1"/>
+<Diffuse r="0.89803921568627454" g="0.92156862745098034" b="0.92941176470588238" a="1"/>
+<Specular r="0.44901960784313727" g="0.46078431372549017" b="0.46470588235294119" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="Body28" uid="Body28*:*Default" version="108">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="Body28.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>0.027382544031041331</Mass>
+<CenterOfMass>0 0.29499999999999971 0.035750000000000101</CenterOfMass>
+<Inertia>4.0085315508356591e-06 4.6512889056823085e-06 3.8393517677201153e-06 0 0 0</Inertia>
+</MassProperties>
+<GeometryFile name="Body28_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.89411764705882346" g="0.89411764705882346" b="0.89411764705882346" a="1"/>
+<Diffuse r="0.89411764705882346" g="0.89411764705882346" b="0.89411764705882346" a="1"/>
+<Specular r="0.44705882352941173" g="0.44705882352941173" b="0.44705882352941173" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="Body29" uid="Body29*:*Default" version="108">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="Body29.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>0.0009291260260126887</Mass>
+<CenterOfMass>-1.5000013855074486e-12 0.27851623176388479 0.13856250825172264</CenterOfMass>
+<Inertia>1.3607824909055613e-08 1.8552584699647938e-08 1.4683027481748781e-08 -2.3057793580901375e-09 0 0</Inertia>
+</MassProperties>
+<GeometryFile name="Body29_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.89411764705882346" g="0.89411764705882346" b="0.89411764705882346" a="1"/>
+<Diffuse r="0.89411764705882346" g="0.89411764705882346" b="0.89411764705882346" a="1"/>
+<Specular r="0.44705882352941173" g="0.44705882352941173" b="0.44705882352941173" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="Body30" uid="Body30*:*Default" version="108">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="Body30.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>0.0017896991118017791</Mass>
+<CenterOfMass>0 0.27398469282872501 0.14067559956041509</CenterOfMass>
+<Inertia>8.6365884626790269e-08 1.6232963146073723e-07 1.0854030554418772e-07 -3.2051811202134808e-08 0 0</Inertia>
+</MassProperties>
+<GeometryFile name="Body30_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.89411764705882346" g="0.89411764705882346" b="0.89411764705882346" a="1"/>
+<Diffuse r="0.89411764705882346" g="0.89411764705882346" b="0.89411764705882346" a="1"/>
+<Specular r="0.44705882352941173" g="0.44705882352941173" b="0.44705882352941173" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="Body32" uid="Body32*:*Default" version="108">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="Body32.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>0.004145097335529241</Mass>
+<CenterOfMass>0 0.27081261557407349 0.14215476347651884</CenterOfMass>
+<Inertia>2.9227438807605974e-07 6.7823718490141958e-07 4.9747194217267335e-07 -1.0771381371907318e-07 0 0</Inertia>
+</MassProperties>
+<GeometryFile name="Body32_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.89411764705882346" g="0.89411764705882346" b="0.89411764705882346" a="1"/>
+<Diffuse r="0.89411764705882346" g="0.89411764705882346" b="0.89411764705882346" a="1"/>
+<Specular r="0.44705882352941173" g="0.44705882352941173" b="0.44705882352941173" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="Body34" uid="Body34*:*Default" version="108">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="Body34.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>0.011263026403552279</Mass>
+<CenterOfMass>0 0.26100000000000001 0.13000000000000003</CenterOfMass>
+<Inertia>1.2842980559332105e-06 1.5493058843561821e-06 6.6359418653841254e-07 0 0 0</Inertia>
+</MassProperties>
+<GeometryFile name="Body34_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.89411764705882346" g="0.89411764705882346" b="0.89411764705882346" a="1"/>
+<Diffuse r="0.89411764705882346" g="0.89411764705882346" b="0.89411764705882346" a="1"/>
+<Specular r="0.44705882352941173" g="0.44705882352941173" b="0.44705882352941173" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="Body36" uid="Body36*:*Default" version="108">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="Body36.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>0.0051341592653590448</Mass>
+<CenterOfMass>0 0.26500000000000024 0.11099999999999999</CenterOfMass>
+<Inertia>3.5723024812762889e-07 8.4839531611183244e-07 1.1919344728651705e-06 0 0 0</Inertia>
+</MassProperties>
+<GeometryFile name="Body36_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.89411764705882346" g="0.89411764705882346" b="0.89411764705882346" a="1"/>
+<Diffuse r="0.89411764705882346" g="0.89411764705882346" b="0.89411764705882346" a="1"/>
+<Specular r="0.44705882352941173" g="0.44705882352941173" b="0.44705882352941173" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="Body47" uid="Body47*:*Default" version="555">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="Body47.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>0.41995186074579316</Mass>
+<CenterOfMass>-3.825657939141805e-05 0.1405303351037423 0.05449999999999991</CenterOfMass>
+<Inertia>0.004205390799875028 0.0019682847065853322 0.0061719257070405875 0 0 -7.9923128529709182e-07</Inertia>
+</MassProperties>
+<GeometryFile name="Body47_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="1" g="1" b="1" a="1"/>
+<Diffuse r="1" g="1" b="1" a="1"/>
+<Specular r="1" g="1" b="1" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="Body48" uid="Body48*:*Default" version="130">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="Body48.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>0.023</Mass>
+<CenterOfMass>0 0.2950000000000001 0.018000000000000019</CenterOfMass>
+<Inertia>2.9518749670990266e-06 5.8594770276929155e-06 8.7076986654452761e-06 0 0 0</Inertia>
+</MassProperties>
+<GeometryFile name="Body48_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.89411764705882346" g="0.89411764705882346" b="0.89411764705882346" a="1"/>
+<Diffuse r="0.89411764705882346" g="0.89411764705882346" b="0.89411764705882346" a="1"/>
+<Specular r="0.44705882352941173" g="0.44705882352941173" b="0.44705882352941173" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="Body51" uid="Body51*:*Default" version="194">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="Body51.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>0.23900205568837027</Mass>
+<CenterOfMass>-6.1942735685550022e-06 0.12222176325678044 0.107</CenterOfMass>
+<Inertia>0.0016801113496760049 0.0006503251923036849 0.0023297992031645221 0 0 9.7638348372614249e-08</Inertia>
+</MassProperties>
+<GeometryFile name="Body51_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="1" g="1" b="1" a="1"/>
+<Diffuse r="1" g="1" b="1" a="1"/>
+<Specular r="1" g="1" b="1" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="Body7" uid="Body7*:*Default" version="123">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="Body7.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>0.00088357116619517642</Mass>
+<CenterOfMass>-0.049000000000499901 0.217 0.080999999999999975</CenterOfMass>
+<Inertia>1.5048321148070442e-07 1.5048321148070439e-07 2.76115437053675e-09 0 0 0</Inertia>
+</MassProperties>
+<GeometryFile name="Body7_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.89411764705882346" g="0.89411764705882346" b="0.89411764705882346" a="1"/>
+<Diffuse r="0.89411764705882346" g="0.89411764705882346" b="0.89411764705882346" a="1"/>
+<Specular r="0.44705882352941173" g="0.44705882352941173" b="0.44705882352941173" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="Broadcom BCM2711B0 CPU, RPi4ModelB.step" uid="Broadcom BCM2711B0 CPU, RPi4ModelB.step*:*Default" version="102">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="Broadcom BCM2711B0 CPU, RPi4ModelB.step.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>0.00043552320096911808</Mass>
+<CenterOfMass>8.7162572583155084e-06 0.0010317013031279514 -8.7162572583153779e-06</CenterOfMass>
+<Inertia>7.2967684223587727e-09 1.424281075260443e-08 7.2967684223587727e-09 -1.2465588120583292e-13 -2.5855766363748991e-11 1.2465588120590966e-13</Inertia>
+</MassProperties>
+<GeometryFile name="Broadcom BCM2711B0 CPU- RPi4ModelB.step_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.6470588235294118" g="0.61960784313725492" b="0.58823529411764708" a="1"/>
+<Diffuse r="0.6470588235294118" g="0.61960784313725492" b="0.58823529411764708" a="1"/>
+<Specular r="0.3235294117647059" g="0.30980392156862746" b="0.29411764705882354" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="Broadcom BCM54213PE Gigabit Ethernet Transceiver, RPi4ModelB.step" uid="Broadcom BCM54213PE Gigabit Ethernet Transceiver, RPi4ModelB.step*:*Default" version="102">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="Broadcom BCM54213PE Gigabit Ethernet Transceiver, RPi4ModelB.step.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>3.6127265892096814e-05</Mass>
+<CenterOfMass>2.0017911450259925e-07 0.00049797709959060023 -8.3727944313597844e-08</CenterOfMass>
+<Inertia>1.1185893935043511e-10 2.1768050408083746e-10 1.1187163063854437e-10 1.504707219764996e-15 0 -3.5942590483512148e-15</Inertia>
+</MassProperties>
+<GeometryFile name="Broadcom BCM54213PE Gigabit Ethernet Transceiver- RPi4ModelB.step_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.89411764705882346" g="0.89411764705882346" b="0.89411764705882346" a="1"/>
+<Diffuse r="0.89411764705882346" g="0.89411764705882346" b="0.89411764705882346" a="1"/>
+<Specular r="0.44705882352941173" g="0.44705882352941173" b="0.44705882352941173" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="CIRCUIT BOARD.STEP_4.STEP.STEP" uid="CIRCUIT BOARD.STEP_4.STEP.STEP*:*Default" version="102">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="CIRCUIT BOARD.STEP_4.STEP.STEP.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>0.059999999999999998</Mass>
+<CenterOfMass>-3.023621254164177e-10 0.00074999999873621732 -6.4141992228167722e-10</CenterOfMass>
+<Inertia>2.989938660526481e-05 4.9508616066458604e-05 1.9631729461153352e-05 2.3091117239138368e-14 6.3235623373056749e-15 1.0885036428475107e-14</Inertia>
+</MassProperties>
+<GeometryFile name="CIRCUIT BOARD.STEP_4.STEP.STEP_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.25098039215686274" g="0.25098039215686274" b="0.25098039215686274" a="1"/>
+<Diffuse r="0.25098039215686274" g="0.25098039215686274" b="0.25098039215686274" a="1"/>
+<Specular r="0.12549019607843137" g="0.12549019607843137" b="0.12549019607843137" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="Camera Connector, RPi4ModelB.step" uid="Camera Connector, RPi4ModelB.step*:*Default" version="102">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="Camera Connector, RPi4ModelB.step.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>0.00028546261200864271</Mass>
+<CenterOfMass>0 0.0027702361962696686 0.0001547792214124192</CenterOfMass>
+<Inertia>1.1069922882253562e-09 1.0269078710385872e-08 1.0792671366314763e-08 -8.321953798845936e-11 0 0</Inertia>
+</MassProperties>
+<GeometryFile name="Camera Connector- RPi4ModelB.step_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.6470588235294118" g="0.51372549019607838" b="0" a="1"/>
+<Diffuse r="0.6470588235294118" g="0.51372549019607838" b="0" a="1"/>
+<Specular r="0.3235294117647059" g="0.25686274509803919" b="0" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="Corps.step" uid="Corps.step*:*Default" version="102">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="Corps.step.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>0.121</Mass>
+<CenterOfMass>7.1023823582558479e-07 -0.00011670365201631978 0.0049358232926098779</CenterOfMass>
+<Inertia>4.8958267118135921e-05 8.3198806016510451e-05 0.00012551697852148004 -6.0092838651284548e-08 2.9020723847657824e-10 1.5342475697436746e-07</Inertia>
+</MassProperties>
+<GeometryFile name="Corps.step_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.67843137254901964" g="0.70980392156862748" b="0.74117647058823533" a="1"/>
+<Diffuse r="0.67843137254901964" g="0.70980392156862748" b="0.74117647058823533" a="1"/>
+<Specular r="0.33921568627450982" g="0.35490196078431374" b="0.37058823529411766" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="Cypress CYW43455 Wireless Module Cover, RPi4ModelB.step" uid="Cypress CYW43455 Wireless Module Cover, RPi4ModelB.step*:*Default" version="102">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="Cypress CYW43455 Wireless Module Cover, RPi4ModelB.step.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>3.8721132500073898e-05</Mass>
+<CenterOfMass>0 0.0012860541269034704 0</CenterOfMass>
+<Inertia>6.9428545039707584e-10 1.1611607415490325e-09 4.7950236623401579e-10 0 0 0</Inertia>
+</MassProperties>
+<GeometryFile name="Cypress CYW43455 Wireless Module Cover- RPi4ModelB.step_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.89803921568627454" g="0.89803921568627454" b="0.89803921568627454" a="1"/>
+<Diffuse r="0.89803921568627454" g="0.89803921568627454" b="0.89803921568627454" a="1"/>
+<Specular r="0.44901960784313727" g="0.44901960784313727" b="0.44901960784313727" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="Display Connector, RPi4ModelB.step" uid="Display Connector, RPi4ModelB.step*:*Default" version="102">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="Display Connector, RPi4ModelB.step.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>0.00028546261200864266</Mass>
+<CenterOfMass>0 0.0027702361962696686 0.00015477922141241926</CenterOfMass>
+<Inertia>1.1069922882253562e-09 1.0269078710385872e-08 1.0792671366314761e-08 -8.3219537988459334e-11 0 0</Inertia>
+</MassProperties>
+<GeometryFile name="Display Connector- RPi4ModelB.step_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.6470588235294118" g="0.51372549019607838" b="0" a="1"/>
+<Diffuse r="0.6470588235294118" g="0.51372549019607838" b="0" a="1"/>
+<Specular r="0.3235294117647059" g="0.25686274509803919" b="0" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="Dupont Pin.STEP-0_4.STEP.STEP" uid="Dupont Pin.STEP-0_4.STEP.STEP*:*Default" version="102">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="Dupont Pin.STEP-0_4.STEP.STEP.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>3.5531875000000048e-06</Mass>
+<CenterOfMass>0 0.0037250000000000004 0</CenterOfMass>
+<Inertia>1.6451147494791679e-11 2.7853597135416686e-13 1.6451147494791679e-11 0 0 0</Inertia>
+</MassProperties>
+<GeometryFile name="Dupont Pin.STEP-0_4.STEP.STEP_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.82745098039215681" g="0.66666666666666663" b="0.12941176470588234" a="1"/>
+<Diffuse r="0.82745098039215681" g="0.66666666666666663" b="0.12941176470588234" a="1"/>
+<Specular r="0.4137254901960784" g="0.33333333333333331" b="0.064705882352941169" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="Dupont Pin.STEP_4.STEP.STEP" uid="Dupont Pin.STEP_4.STEP.STEP*:*Default" version="102">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="Dupont Pin.STEP_4.STEP.STEP.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>3.5531875000000048e-06</Mass>
+<CenterOfMass>0 0.0037250000000000004 0</CenterOfMass>
+<Inertia>1.6451147494791679e-11 2.7853597135416686e-13 1.6451147494791679e-11 0 0 0</Inertia>
+</MassProperties>
+<GeometryFile name="Dupont Pin.STEP_4.STEP.STEP_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.82745098039215681" g="0.66666666666666663" b="0.12941176470588234" a="1"/>
+<Diffuse r="0.82745098039215681" g="0.66666666666666663" b="0.12941176470588234" a="1"/>
+<Specular r="0.4137254901960784" g="0.33333333333333331" b="0.064705882352941169" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="Female Micro HDMI Connector, RPi4ModelB.step" uid="Female Micro HDMI Connector, RPi4ModelB.step*:*Default" version="102">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="Female Micro HDMI Connector, RPi4ModelB.step.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>6.2806433600282789e-05</Mass>
+<CenterOfMass>-4.6870167388293655e-07 0.0015802763367172394 -0.0018059855070098787</CenterOfMass>
+<Inertia>2.5812552761410326e-10 4.6122326777194877e-10 3.0203673030065315e-10 1.0559010435238658e-11 4.8308521610413052e-14 -4.3727759468373269e-14</Inertia>
+</MassProperties>
+<GeometryFile name="Female Micro HDMI Connector- RPi4ModelB.step_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.89411764705882346" g="0.89411764705882346" b="0.89411764705882346" a="1"/>
+<Diffuse r="0.89411764705882346" g="0.89411764705882346" b="0.89411764705882346" a="1"/>
+<Specular r="0.44705882352941173" g="0.44705882352941173" b="0.44705882352941173" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="Female USB Type C Connector, RPi4ModelB.step" uid="Female USB Type C Connector, RPi4ModelB.step*:*Default" version="102">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="Female USB Type C Connector, RPi4ModelB.step.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>0.00012968156946149999</Mass>
+<CenterOfMass>-9.0503729988531741e-11 0.0015934085189572953 -0.0018324020831679355</CenterOfMass>
+<Inertia>6.8337732559436127e-10 1.3827912371793599e-09 9.1606660468958155e-10 -4.8103528259286968e-12 0 0</Inertia>
+</MassProperties>
+<GeometryFile name="Female USB Type C Connector- RPi4ModelB.step_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.89411764705882346" g="0.89411764705882346" b="0.89411764705882346" a="1"/>
+<Diffuse r="0.89411764705882346" g="0.89411764705882346" b="0.89411764705882346" a="1"/>
+<Specular r="0.44705882352941173" g="0.44705882352941173" b="0.44705882352941173" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="FilNoir.step" uid="FilNoir.step*:*Default" version="102">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="FilNoir.step.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>1.5393804002589989e-05</Mass>
+<CenterOfMass>0 0 0.0050000000000000001</CenterOfMass>
+<Inertia>1.3016744101190054e-10 1.3016744101190054e-10 3.7714819806345471e-12 0 0 0</Inertia>
+</MassProperties>
+<GeometryFile name="FilNoir.step_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0" g="0" b="0" a="1"/>
+<Diffuse r="0" g="0" b="0" a="1"/>
+<Specular r="0" g="0" b="0" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="FilNoirUnder.step" uid="FilNoirUnder.step*:*Default" version="102">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="FilNoirUnder.step.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>0.0001092960084183889</Mass>
+<CenterOfMass>0 0 0.035499999999999997</CenterOfMass>
+<Inertia>4.5926820297456101e-08 4.5926820297456101e-08 2.6777522062505277e-11 0 0 0</Inertia>
+</MassProperties>
+<GeometryFile name="FilNoirUnder.step_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0" g="0" b="0" a="1"/>
+<Diffuse r="0" g="0" b="0" a="1"/>
+<Specular r="0" g="0" b="0" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="FilNoirUnder001.step" uid="FilNoirUnder001.step*:*Default" version="102">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="FilNoirUnder001.step.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>9.4909468758292066e-05</Mass>
+<CenterOfMass>8.2969738442916798e-05 0.00019487817872696766 -0.0037550713624278707</CenterOfMass>
+<Inertia>2.8342740940071989e-09 2.8445486122754757e-09 3.0317786910646913e-09 1.3053027789334357e-10 -3.5644657396832731e-11 -4.2214707020190838e-11</Inertia>
+</MassProperties>
+<GeometryFile name="FilNoirUnder001.step_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.67843137254901964" g="0.70980392156862748" b="0.74117647058823533" a="1"/>
+<Diffuse r="0.67843137254901964" g="0.70980392156862748" b="0.74117647058823533" a="1"/>
+<Specular r="0.33921568627450982" g="0.35490196078431374" b="0.37058823529411766" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="FilRouge.step" uid="FilRouge.step*:*Default" version="102">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="FilRouge.step.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>1.5393804002589989e-05</Mass>
+<CenterOfMass>0 0 0.0050000000000000001</CenterOfMass>
+<Inertia>1.3016744101190054e-10 1.3016744101190054e-10 3.7714819806345471e-12 0 0 0</Inertia>
+</MassProperties>
+<GeometryFile name="FilRouge.step_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="1" g="0" b="0" a="1"/>
+<Diffuse r="1" g="0" b="0" a="1"/>
+<Specular r="0.5" g="0" b="0" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="Gigabit Ethernet Port, RPi4ModelB.step" uid="Gigabit Ethernet Port, RPi4ModelB.step*:*Default" version="102">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="Gigabit Ethernet Port, RPi4ModelB.step.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>0.0034909980662527918</Mass>
+<CenterOfMass>8.2190917787348977e-07 0.00019911774990420361 -0.012316612915752746</CenterOfMass>
+<Inertia>1.7877624643374234e-07 2.0171947681371159e-07 1.4426778889145721e-07 -1.987377757949606e-09 -3.822721656613517e-11 2.1715770256481495e-12</Inertia>
+</MassProperties>
+<GeometryFile name="Gigabit Ethernet Port- RPi4ModelB.step_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.89411764705882346" g="0.89411764705882346" b="0.89411764705882346" a="1"/>
+<Diffuse r="0.89411764705882346" g="0.89411764705882346" b="0.89411764705882346" a="1"/>
+<Specular r="0.44705882352941173" g="0.44705882352941173" b="0.44705882352941173" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="JACOBSPARTS-XL4015.step" uid="JACOBSPARTS-XL4015.step*:*Default" version="114">
+<ModelUnits mass="kilogram" length="inch"/>
+<PartFile name="JACOBSPARTS-XL4015.step.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>0.036000000000000004</Mass>
+<CenterOfMass>0.0010683356483908494 0.0042176519586250303 0.00063467383376734356</CenterOfMass>
+<Inertia>4.6569397992716616e-06 1.5498687346023675e-05 1.1585959783879961e-05 8.47648557501288e-08 9.5762597285952224e-08 -7.7889529803336281e-08</Inertia>
+</MassProperties>
+<GeometryFile name="JACOBSPARTS-XL4015.step_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.83137254901960778" g="0.6705882352941176" b="0.12941176470588234" a="1"/>
+<Diffuse r="0.83137254901960778" g="0.6705882352941176" b="0.12941176470588234" a="1"/>
+<Specular r="0.41568627450980389" g="0.3352941176470588" b="0.064705882352941169" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="KF128-3.5-2P.STEP_3.STEP.STEP" uid="KF128-3.5-2P.STEP_3.STEP.STEP*:*Default" version="102">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="KF128-3.5-2P.STEP_3.STEP.STEP.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>0.00034243311940964716</Mass>
+<CenterOfMass>0.00014940602113417377 -0.0035001825318664781 0.0040881118669223041</CenterOfMass>
+<Inertia>3.4323878202744835e-09 3.2728430086565991e-09 2.6982515937447096e-09 -7.5486161246807963e-14 4.1090262492625249e-11 -1.6030929711786379e-14</Inertia>
+</MassProperties>
+<GeometryFile name="KF128-3.5-2P.STEP_3.STEP.STEP_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.80000000000000004" g="0.80000000000000004" b="0.80000000000000004" a="1"/>
+<Diffuse r="0.80000000000000004" g="0.80000000000000004" b="0.80000000000000004" a="1"/>
+<Specular r="0.40000000000000002" g="0.40000000000000002" b="0.40000000000000002" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="KF128-3.5-5P.STEP_3.STEP.STEP" uid="KF128-3.5-5P.STEP_3.STEP.STEP*:*Default" version="102">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="KF128-3.5-5P.STEP_3.STEP.STEP.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>0.00085608279852411877</Mass>
+<CenterOfMass>0.00014940602113417285 -0.0087501825318664888 0.0040881118669223084</CenterOfMass>
+<Inertia>2.6933244544047074e-08 8.1821075216415243e-09 2.5097903977722617e-08 -1.887154030760206e-13 1.0272565623156695e-10 -4.0077324283511485e-14</Inertia>
+</MassProperties>
+<GeometryFile name="KF128-3.5-5P.STEP_3.STEP.STEP_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.80000000000000004" g="0.80000000000000004" b="0.80000000000000004" a="1"/>
+<Diffuse r="0.80000000000000004" g="0.80000000000000004" b="0.80000000000000004" a="1"/>
+<Specular r="0.40000000000000002" g="0.40000000000000002" b="0.40000000000000002" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="KF128-3.5-6P.STEP_3.STEP.STEP" uid="KF128-3.5-6P.STEP_3.STEP.STEP*:*Default" version="102">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="KF128-3.5-6P.STEP_3.STEP.STEP.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>0.001027299358228943</Mass>
+<CenterOfMass>0.00014940602113417252 -0.010500182531866492 0.0040881118669223119</CenterOfMass>
+<Inertia>4.3855609162968997e-08 9.8185290259698421e-09 4.1653200483379634e-08 -2.264584836747535e-13 1.2327078747788163e-10 -4.8092789141613075e-14</Inertia>
+</MassProperties>
+<GeometryFile name="KF128-3.5-6P.STEP_3.STEP.STEP_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.80000000000000004" g="0.80000000000000004" b="0.80000000000000004" a="1"/>
+<Diffuse r="0.80000000000000004" g="0.80000000000000004" b="0.80000000000000004" a="1"/>
+<Specular r="0.40000000000000002" g="0.40000000000000002" b="0.40000000000000002" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="Microphone Plug, RPi4ModelB.step" uid="Microphone Plug, RPi4ModelB.step*:*Default" version="102">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="Microphone Plug, RPi4ModelB.step.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>0.00033124293641448039</Mass>
+<CenterOfMass>5.0823478820698822e-06 0.002825089906627816 0.0011612870409451652</CenterOfMass>
+<Inertia>7.647851210504837e-09 8.1709983054562309e-09 2.8308833292284247e-09 4.1566030087911037e-11 1.8599351278816654e-11 2.3183207244748871e-12</Inertia>
+</MassProperties>
+<GeometryFile name="Microphone Plug- RPi4ModelB.step_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.75294117647058822" g="0.75294117647058822" b="0.75294117647058822" a="1"/>
+<Diffuse r="0.75294117647058822" g="0.75294117647058822" b="0.75294117647058822" a="1"/>
+<Specular r="0.37647058823529411" g="0.37647058823529411" b="0.37647058823529411" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="Motor Hub" uid="Motor Hub*:*Default" version="315">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="Motor Hub.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>0.01582077606511828</Mass>
+<CenterOfMass>-1.3882535427862318e-11 0.0092762485949965494 0.0093714614438781384</CenterOfMass>
+<Inertia>2.9891711804082811e-06 5.0365204136088102e-06 5.0808411329159885e-06 -2.0231080562979065e-07 1.8396275879756173e-12 2.9418997589636551e-12</Inertia>
+</MassProperties>
+<GeometryFile name="Motor Hub_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.89411764705882346" g="0.89411764705882346" b="0.89411764705882346" a="1"/>
+<Diffuse r="0.89411764705882346" g="0.89411764705882346" b="0.89411764705882346" a="1"/>
+<Specular r="0.44705882352941173" g="0.44705882352941173" b="0.44705882352941173" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="MxL7704 Universal PMIC, RPi4ModelB.step" uid="MxL7704 Universal PMIC, RPi4ModelB.step*:*Default" version="102">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="MxL7704 Universal PMIC, RPi4ModelB.step.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>2.0056846209907487e-05</Mass>
+<CenterOfMass>-1.8863770599598913e-07 0.0003987423102582297 -8.969389305038703e-08</CenterOfMass>
+<Inertia>4.2989392591602252e-11 8.3837910588446142e-11 4.2995342664285873e-11 7.1286657911358718e-16 2.1959645140705356e-15 1.4990932133709043e-15</Inertia>
+</MassProperties>
+<GeometryFile name="MxL7704 Universal PMIC- RPi4ModelB.step_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.89411764705882346" g="0.89411764705882346" b="0.89411764705882346" a="1"/>
+<Diffuse r="0.89411764705882346" g="0.89411764705882346" b="0.89411764705882346" a="1"/>
+<Specular r="0.44705882352941173" g="0.44705882352941173" b="0.44705882352941173" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="PCB, RPi4ModelB.step" uid="PCB, RPi4ModelB.step*:*Default" version="102">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="PCB, RPi4ModelB.step.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>0.049000000000000002</Mass>
+<CenterOfMass>0.00012078223333921356 0 0.00017259459791494494</CenterOfMass>
+<Inertia>1.2580654327418945e-05 4.1987752641453037e-05 2.9427995119585351e-05 0 6.4337929010816939e-08 0</Inertia>
+</MassProperties>
+<GeometryFile name="PCB- RPi4ModelB.step_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.89411764705882346" g="0.89411764705882346" b="0.89411764705882346" a="1"/>
+<Diffuse r="0.89411764705882346" g="0.89411764705882346" b="0.89411764705882346" a="1"/>
+<Specular r="0.44705882352941173" g="0.44705882352941173" b="0.44705882352941173" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="Positif1.step" uid="Positif1.step*:*Default" version="102">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="Positif1.step.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>2.890825161271754e-05</Mass>
+<CenterOfMass>-0.00033807477139433535 0 -5.8852466458058232e-08</CenterOfMass>
+<Inertia>2.2052740207191418e-10 1.1151328441148554e-10 1.1151328451161252e-10 0 -6.9883252804087212e-16 0</Inertia>
+</MassProperties>
+<GeometryFile name="Positif1.step_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.50588235294117645" g="0.50588235294117645" b="0.50588235294117645" a="1"/>
+<Diffuse r="0.50588235294117645" g="0.50588235294117645" b="0.50588235294117645" a="1"/>
+<Specular r="0.25294117647058822" g="0.25294117647058822" b="0.25294117647058822" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="Positif2.step" uid="Positif2.step*:*Default" version="102">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="Positif2.step.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>2.8908251612717083e-05</Mass>
+<CenterOfMass>0.035561925228605663 0.02 0.010999941147533552</CenterOfMass>
+<Inertia>2.2052740207191097e-10 1.1151328441148394e-10 1.1151328451161089e-10 0 -6.9883252808877195e-16 0</Inertia>
+</MassProperties>
+<GeometryFile name="Positif2.step_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.67843137254901964" g="0.70980392156862748" b="0.74117647058823533" a="1"/>
+<Diffuse r="0.67843137254901964" g="0.70980392156862748" b="0.74117647058823533" a="1"/>
+<Specular r="0.33921568627450982" g="0.35490196078431374" b="0.37058823529411766" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="Positif3.step" uid="Positif3.step*:*Default" version="102">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="Positif3.step.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>2.8908251612717083e-05</Mass>
+<CenterOfMass>0.035561925228605663 0.02 0.010999941147533552</CenterOfMass>
+<Inertia>2.2052740207191097e-10 1.1151328441148394e-10 1.1151328451161089e-10 0 -6.9883252808877195e-16 0</Inertia>
+</MassProperties>
+<GeometryFile name="Positif3.step_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.67843137254901964" g="0.70980392156862748" b="0.74117647058823533" a="1"/>
+<Diffuse r="0.67843137254901964" g="0.70980392156862748" b="0.74117647058823533" a="1"/>
+<Specular r="0.33921568627450982" g="0.35490196078431374" b="0.37058823529411766" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="SD Card Slot, RPi4ModelB.step" uid="SD Card Slot, RPi4ModelB.step*:*Default" version="102">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="SD Card Slot, RPi4ModelB.step.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>8.5448783871269692e-05</Mass>
+<CenterOfMass>0.00050610235901138662 0.00070760774915593408 -0.0012786661211041783</CenterOfMass>
+<Inertia>9.363489326296427e-10 2.1656415549880687e-09 1.263999158773301e-09 2.2786295231425858e-11 -8.8614283180671732e-11 -3.3969926553104373e-12</Inertia>
+</MassProperties>
+<GeometryFile name="SD Card Slot- RPi4ModelB.step_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.6470588235294118" g="0.51764705882352935" b="0" a="1"/>
+<Diffuse r="0.6470588235294118" g="0.51764705882352935" b="0" a="1"/>
+<Specular r="0.3235294117647059" g="0.25882352941176467" b="0" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="Spring1.step" uid="Spring1.step*:*Default" version="102">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="Spring1.step.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>9.4909468758314048e-05</Mass>
+<CenterOfMass>0.030055071362429391 0.00019487817872799361 0.0092829697384437682</CenterOfMass>
+<Inertia>3.0317786910657447e-09 2.8445486122769196e-09 2.8342740940085998e-09 -4.2214707020403068e-11 3.5644657396334465e-11 -1.3053027789395871e-10</Inertia>
+</MassProperties>
+<GeometryFile name="Spring1.step_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.67843137254901964" g="0.70980392156862748" b="0.74117647058823533" a="1"/>
+<Diffuse r="0.67843137254901964" g="0.70980392156862748" b="0.74117647058823533" a="1"/>
+<Specular r="0.33921568627450982" g="0.35490196078431374" b="0.37058823529411766" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="Spring3.step" uid="Spring3.step*:*Default" version="102">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="Spring3.step.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>9.4909468758314048e-05</Mass>
+<CenterOfMass>0.030055071362429391 0.00019487817872799361 0.0092829697384437682</CenterOfMass>
+<Inertia>3.0317786910657447e-09 2.8445486122769196e-09 2.8342740940085998e-09 -4.2214707020403068e-11 3.5644657396334465e-11 -1.3053027789395871e-10</Inertia>
+</MassProperties>
+<GeometryFile name="Spring3.step_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.67843137254901964" g="0.70980392156862748" b="0.74117647058823533" a="1"/>
+<Diffuse r="0.67843137254901964" g="0.70980392156862748" b="0.74117647058823533" a="1"/>
+<Specular r="0.33921568627450982" g="0.35490196078431374" b="0.37058823529411766" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="VIA VL805 PCIe USB 3.0 controller, RPi4ModelB.step" uid="VIA VL805 PCIe USB 3.0 controller, RPi4ModelB.step*:*Default" version="102">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="VIA VL805 PCIe USB 3.0 controller, RPi4ModelB.step.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>5.1719862172176227e-05</Mass>
+<CenterOfMass>-8.9512569138891765e-08 0.00039613428721082346 -4.6493917571652148e-07</CenterOfMass>
+<Inertia>2.8166898816942296e-10 5.5776474728902453e-10 2.8168220112325459e-10 9.5912311660482731e-15 5.6962389483412873e-15 1.8466749080700317e-15</Inertia>
+</MassProperties>
+<GeometryFile name="VIA VL805 PCIe USB 3.0 controller- RPi4ModelB.step_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.89411764705882346" g="0.89411764705882346" b="0.89411764705882346" a="1"/>
+<Diffuse r="0.89411764705882346" g="0.89411764705882346" b="0.89411764705882346" a="1"/>
+<Specular r="0.44705882352941173" g="0.44705882352941173" b="0.44705882352941173" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="Wheel&apos;&apos;s Body.STEP" uid="Wheel&apos;&apos;s Body.STEP*:*Default" version="102">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="Wheel&apos;&apos;s Body.STEP.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>0.0022475609442351671</Mass>
+<CenterOfMass>0 0.0036654412911957543 0</CenterOfMass>
+<Inertia>1.0947539114312037e-07 2.204645653682864e-07 1.373723124909703e-07 0 0 0</Inertia>
+</MassProperties>
+<GeometryFile name="Wheel&apos;&apos;s Body.STEP_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.66666666666666663" g="0.69803921568627447" b="0.76862745098039209" a="1"/>
+<Diffuse r="0.66666666666666663" g="0.69803921568627447" b="0.76862745098039209" a="1"/>
+<Specular r="0.33333333333333331" g="0.34901960784313724" b="0.38431372549019605" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="XL4016.stp" uid="XL4016.stp*:*Default" version="114">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="XL4016.stp.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>0.052000000000000005</Mass>
+<CenterOfMass>0.00038850721906307504 0.0023186045483017531 0.0076280778808167134</CenterOfMass>
+<Inertia>1.1057924026774737e-05 1.6297654752813816e-05 2.2805741013266321e-05 -1.6902500320380017e-06 1.6854761477228965e-08 4.1333897046328868e-07</Inertia>
+</MassProperties>
+<GeometryFile name="XL4016.stp_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.90980392156862744" g="0.59607843137254901" b="0.15294117647058825" a="1"/>
+<Diffuse r="0.90980392156862744" g="0.59607843137254901" b="0.15294117647058825" a="1"/>
+<Specular r="0.45490196078431372" g="0.29803921568627451" b="0.076470588235294124" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="jga25-371_12vdc_250rpm.stp" uid="jga25-371_12vdc_250rpm.stp*:*Default" version="114">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="jga25-371_12vdc_250rpm.stp.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>0.095000000000000001</Mass>
+<CenterOfMass>0 -0.0073124758435809314 -0.00025171731407375294</CenterOfMass>
+<Inertia>3.0968276109551725e-05 7.1842098089498108e-06 3.0674162990715019e-05 -6.5461061556902182e-07 0 0</Inertia>
+</MassProperties>
+<GeometryFile name="jga25-371_12vdc_250rpm.stp_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.96078431372549022" g="0.96078431372549022" b="0.96078431372549022" a="1"/>
+<Diffuse r="0.96078431372549022" g="0.96078431372549022" b="0.96078431372549022" a="1"/>
+<Specular r="0.48039215686274511" g="0.48039215686274511" b="0.48039215686274511" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="pcb&amp;bucks" uid="pcb&amp;bucks*:*Default" version="123">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="pcb&amp;bucks.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>0.089999999999999997</Mass>
+<CenterOfMass>0.1249952117619407 0.032500000000000001 0.0015000000000000002</CenterOfMass>
+<Inertia>3.1615946085659293e-05 0.00046674038561920144 0.00049822133170486071 0 0 0</Inertia>
+</MassProperties>
+<GeometryFile name="pcb&amp;bucks_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.89411764705882346" g="0.89411764705882346" b="0.89411764705882346" a="1"/>
+<Diffuse r="0.89411764705882346" g="0.89411764705882346" b="0.89411764705882346" a="1"/>
+<Specular r="0.44705882352941173" g="0.44705882352941173" b="0.44705882352941173" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="pcb.step" uid="pcb.step*:*Default" version="102">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="pcb.step.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>0.019</Mass>
+<CenterOfMass>-3.1355336111451782e-05 -1.2226392699116644e-05 -0.00058462367845867221</CenterOfMass>
+<Inertia>3.6016646436893787e-07 6.0467283776442971e-07 9.5090699133899002e-07 -2.9002642238021384e-09 6.1126073982596172e-10 -1.4290079936197928e-09</Inertia>
+</MassProperties>
+<GeometryFile name="pcb.step_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.70196078431372544" g="0.70196078431372544" b="0.70196078431372544" a="1"/>
+<Diffuse r="0.70196078431372544" g="0.70196078431372544" b="0.70196078431372544" a="1"/>
+<Specular r="0.35098039215686272" g="0.35098039215686272" b="0.35098039215686272" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="rivet.step" uid="rivet.step*:*Default" version="102">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="rivet.step.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>2.8445730118676026e-06</Mass>
+<CenterOfMass>0.00049999999999999979 0 0</CenterOfMass>
+<Inertia>4.2268594858981895e-12 2.7434828206101577e-12 2.7434828206101561e-12 0 0 0</Inertia>
+</MassProperties>
+<GeometryFile name="rivet.step_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.71372549019607845" g="0.42745098039215684" b="0.1803921568627451" a="1"/>
+<Diffuse r="0.71372549019607845" g="0.42745098039215684" b="0.1803921568627451" a="1"/>
+<Specular r="0.35686274509803922" g="0.21372549019607842" b="0.090196078431372548" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="vero board" uid="vero board*:*Default" version="116">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="vero board.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>0.01</Mass>
+<CenterOfMass>1.2931995377969451e-05 -9.8529488594117593e-06 0.001</CenterOfMass>
+<Inertia>4.2459558813005875e-06 7.3042951370659442e-06 1.1543584351699864e-05 0 0 4.1369643380620445e-09</Inertia>
+</MassProperties>
+<GeometryFile name="vero board_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.89411764705882346" g="0.89411764705882346" b="0.89411764705882346" a="1"/>
+<Diffuse r="0.89411764705882346" g="0.89411764705882346" b="0.89411764705882346" a="1"/>
+<Specular r="0.44705882352941173" g="0.44705882352941173" b="0.44705882352941173" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+</Parts>
+</SimscapeMultibodyImportXML>
