@@ -34,7 +34,7 @@ p.x_front = 0.3205;  % rear axle -> front face [m]  (CAD)
 p.x_rear  = 0.0525;  % rear axle -> rear face [m]   (CAD)
 
 %% ---------------- Track / obstacles ----------------
-c.task      = 1;       % 1 = lane following, 2 = obstacle avoidance
+c.task      = 2;       % 1 = lane following, 2 = obstacle avoidance
 c.lane_w    = 0.40;    % lane width, tape centre to tape centre [m]
 c.tape_w    = 0.019;   % electrical tape width [m]
 c.track_len = 10;      % [m]
@@ -47,6 +47,27 @@ c.obs       = [3.91 0;    % [x of near face, y centre] obstacle 1 (right lane)
 c.obs_size  = [0.18 0.18];   % [depth along x, width along y] of a box [m]
 c.obs_h     = 0.22;          % box height [m]
 c.x0        = 0.2;     % start: rear axle at x = 0.2 m (Gazebo spawn_x)
+
+% ---- Demo modes: prove the car SENSES the boxes (Task 2 only) ----
+% 0 = real course, 1 = boxes moved to x = 5.5 / 8.5,
+% 2 = boxes at RANDOM positions (new every run),
+% 3 = sensor switched OFF -> the car drives straight through the first box
+c.demo      = 0;
+c.sensor_on = 1;
+switch c.demo
+    case 1
+        c.obs(:,1) = [5.5; 8.5];
+    case 2
+        rng('shuffle');                            % different every run and session
+        c.obs(:,1) = [3 + 2*rand; 7 + 1.5*rand];   % box 1: 3-5 m, box 2: 7-8.5 m
+    case 3
+        c.sensor_on = 0;
+end
+if c.demo > 0 && c.task == 2
+    onoff = {'OFF', 'ON'};
+    fprintf('DEMO %d: boxes at x = %.2f m and %.2f m, sensor %s\n', ...
+        c.demo, c.obs(1,1), c.obs(2,1), onoff{c.sensor_on + 1});
+end
 
 %% ---------------- Visualisation (Simscape Brick Solids) ----------------
 % Task-2-only items (obstacles, left tape) hide themselves in Task 1.
@@ -120,7 +141,7 @@ c.dt      = 1e-3;      % plant step [s]
 c.dt_ctrl = 0.02;      % controller step [s] (50 Hz)
 c.T_end   = 60;        % safety limit for sim_mission / gazebo_drive
 % Simscape stop time (model StopTime = c.T_stop): robot stops at ~14 s / ~16.5 s
-if c.task == 1, c.T_stop = 15; else, c.T_stop = 17; end
+if c.task == 1, c.T_stop = 15; else, c.T_stop = 16.5; end
 c.pose0   = [c.x0; c.y_right; 0];
 c.z0      = [c.pose0; 0; 0; 0; 0];    % [X Y th v w intL intR]
 % mission_step memory (fed back through Unit Delays in Simulink):
