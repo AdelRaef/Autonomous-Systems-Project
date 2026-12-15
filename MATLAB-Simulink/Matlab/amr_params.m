@@ -118,7 +118,9 @@ c.Kd      = 0.1;
 %% ---------------- Simulation ----------------
 c.dt      = 1e-3;      % plant step [s]
 c.dt_ctrl = 0.02;      % controller step [s] (50 Hz)
-c.T_end   = 60;
+c.T_end   = 60;        % safety limit for sim_mission / gazebo_drive
+% Simscape stop time (model StopTime = c.T_stop): robot stops at ~14 s / ~16.5 s
+if c.task == 1, c.T_stop = 15; else, c.T_stop = 17; end
 c.pose0   = [c.x0; c.y_right; 0];
 c.z0      = [c.pose0; 0; 0; 0; 0];    % [X Y th v w intL intR]
 % mission_step memory (fed back through Unit Delays in Simulink):

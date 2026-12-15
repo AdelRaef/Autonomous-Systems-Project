@@ -108,6 +108,9 @@ t = double(msg.header.stamp.sec) + 1e-9*double(msg.header.stamp.nanosec);
 end
 
 function stop_robot(pub)
-m = ros2message(pub);          % all-zero Twist
-send(pub, m);
+% Send an all-zero Twist; harmless if the publisher is already gone.
+try
+    send(pub, ros2message('geometry_msgs/Twist'));
+catch
+end
 end
