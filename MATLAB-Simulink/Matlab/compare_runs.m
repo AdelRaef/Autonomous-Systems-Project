@@ -39,7 +39,13 @@ if ~isempty(out_simscape)
     v = out_simscape.pose_log.signals.values;
     if ndims(v) == 3, v = squeeze(v)'; end
     t = out_simscape.pose_log.time;
-    runs{end+1} = make_run('Simscape', t, v(:,1), v(:,2), [], [], []);
+    d = [];
+    if any(strcmp(out_simscape.who, 'd_log'))      % optional To Workspace on d
+        [td, dv] = read_log(out_simscape.d_log);
+        [td, iu] = unique(td);
+        d = interp1(td, dv(iu), t, 'previous', 'extrap');
+    end
+    runs{end+1} = make_run('Simscape', t, v(:,1), v(:,2), [], d, []);
 end
 
 % ---- 4) MATLAB controller driving Gazebo
@@ -124,12 +130,25 @@ disp(T)
 end
 
 % =====================================================================
+function [t, v] = read_log(L)
+% To Workspace data in any save format: timeseries, structure with time, array
+if isa(L, 'timeseries')
+    t = L.Time;  v = squeeze(L.Data);
+elseif isstruct(L)
+    t = L.time;  v = squeeze(L.signals.values);
+else
+    t = (0:numel(L)-1)'*0.02;  v = L;
+end
+t = t(:);  v = v(:);
+end
+
 function r = make_run(name, t, x, y, v, d, rpm)
 t = t(:); x = x(:); y = y(:);
 if isempty(v) && numel(t) > 2 && max(diff(t)) > 5*median(diff(t))
     % variable-step log (Simscape): resample to a uniform 0.01 s grid first
     [t, iu] = unique(t);  x = x(iu);  y = y(iu);
     tu = (t(1):0.01:t(end))';
+    if ~isempty(d), d = d(:); d = interp1(t, d(iu), tu, 'previous'); end
     x = interp1(t, x, tu);  y = interp1(t, y, tu);  t = tu;
 end
 i0 = find(x > x(1) + 0.005, 1);                    % starts moving

@@ -62,6 +62,25 @@ save('simscape_task2.mat', 'out')      % load later with: load('simscape_task2.m
 
 ---
 
+## 2b. Demo for the TA: the car senses the boxes, it does not memorise them
+
+Task 2 only. In `amr_params.m` set `c.task = 2` and `c.demo`, save, run `out = sim('Chassis3');`
+(the Command Window prints where the boxes are):
+
+| `c.demo` | What happens |
+|---|---|
+| 0 | Real course (boxes at 4 m and 8 m) |
+| 1 | Boxes moved to 5.5 m / 8.5 m: lane changes move with them (≈1.4 m before each box) |
+| 2 | Boxes at random positions, new every run: car still avoids both |
+| 3 | Sensor switched OFF: car drives straight through the first box |
+
+Show the scope with `d` (sensor) and the mode (Selector on `lsnew`, element 6:
+0 cruise, 1 lane change, 2 recenter, 3 finish, 4 finished, 5 blocked):
+the lane change starts exactly when `d` drops to 1.10 m.
+Set `c.demo = 0` again afterwards.
+
+---
+
 ## 3. Comparison plots (MATLAB vs Gazebo) for the report
 
 The task number must match the `c.task` the Simscape run used.
