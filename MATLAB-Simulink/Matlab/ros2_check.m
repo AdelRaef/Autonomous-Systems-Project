@@ -7,8 +7,8 @@ setenv('ROS_DOMAIN_ID', '0');      % must equal ROS_DOMAIN_ID in the Ubuntu term
 % setenv('RMW_IMPLEMENTATION', 'rmw_fastrtps_cpp');
 
 [p, c] = amr_params;               % same params as Option 1
-c.us_max   = 3.0;                  % LiDAR range used by scan_front
-x_lidar_to_front = 0.10;           % measure on your URDF [m]
+c.us_max   = 2.0;                  % Gazebo ToF ray fan max range (amr_cad.urdf.xacro)
+x_lidar_to_front = 0.0;            % tof_link sits on the front face (x = 0.325 m)
 
 disp('--- topics visible from MATLAB ---')
 ros2 topic list

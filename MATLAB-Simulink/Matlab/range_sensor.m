@@ -3,9 +3,10 @@ function d = range_sensor(pose, c, p)
 % front face to the nearest obstacle inside the beam cone.
 % Returns c.us_max when nothing is seen.  pose = [X; Y; theta]
 th = pose(3);
-xs = pose(1) + p.x_front/2*cos(th);      % sensor at the front centre
-ys = pose(2) + p.x_front/2*sin(th);
+xs = pose(1) + c.tof_x*cos(th);          % sensor at the front face
+ys = pose(2) + c.tof_x*sin(th);          % (pose is the rear axle)
 d  = c.us_max;
+if c.task ~= 2, return, end              % Task 1 course has no obstacles
 for k = 1:size(c.obs, 1)
     dx = c.obs(k,1) - xs;
     dy = c.obs(k,2) - ys;
