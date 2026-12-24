@@ -1,0 +1,94 @@
+# =============================================================================
+# TASK 2 SETTINGS — 10 m Two-Lane Road with 60 cm ToF Obstacle Avoidance
+# Edit ONLY this file for Task 2 tuning (does NOT affect Task 1).
+# =============================================================================
+real_mission_controller:
+  ros__parameters:
+    task: 2
+    enable_drive: false
+    control_rate_hz: 50.0
+
+    # TRACK & ROBOT GEOMETRY (10 m track, two 40 cm lanes, 130 mm wheels)
+    start_x: 0.00
+    goal_x: 10.50
+    lane_width_m: 0.40
+    tof_x_m: 0.325
+    wheel_radius_m: 0.065
+    track_width_m: 0.20849
+    max_wheel_rpm: 250.0
+
+    # TASK 2 SPEEDS (0.85 m/s crisp cruise -> low-speed stabilized lane shift & heading align -> 0.85 m/s)
+    finish_brake_before_goal: false
+    cruise_speed: 0.85
+    correction_speed: 0.55
+    correction_speed_ratio: 0.68
+    lane_change_speed: 0.26
+    recenter_speed: 0.22
+    finish_speed: 0.30
+    obstacle_approach_speed: 0.45
+    close_obstacle_speed: 0.14
+    acceleration: 0.95
+    deceleration: 2.20
+    finish_deceleration: 0.75
+    finish_slow_distance: 0.60
+    finish_control_distance: 0.90
+
+    # OBSTACLES & LOW-SPEED STABILIZED LANE SWITCHING (triggers for ANY ToF reading < 0.90 m!)
+    #   switch_distance: triggers lane switch whenever ToF < this threshold (default 0.90 m)
+    #   lane_switch_shift_m: sideways shift into adjacent lane (default 0.44 m — centered, no outer tape touch!)
+    #   lane_change_angle_deg: controlled dodge angle at low speed (default 34 deg)
+    obstacle_slow_distance: 0.90
+    switch_distance: 0.90
+    close_obstacle_distance: 0.22
+    emergency_stop_distance: 0.10
+    detect_confirm_count: 2
+    clear_confirm_count: 3
+    clear_range_m: 1.05
+    lane_switch_shift_m: 0.44
+    lane_change_angle_deg: 34.0
+    lane_change_length_ratio: 1.10
+    lane_change_min_length: 0.80
+    lane_change_max_length: 1.20
+    lane_change_lookahead: 0.28
+    lane_change_steering_gain: 3.4
+    lane_change_yaw_limit: 1.80
+
+    # MATHEMATICALLY CRITICALLY-DAMPED PID FOR 0.85 m/s (zeta = 0.95 -> ZERO fishtailing!)
+    # Uses 50 Hz IMU heading (zero delay) for lateral damping instead of lagged camera derivative (kd_lat_angle: 0.0).
+    k_lat_angle: 0.18
+    kd_lat_angle: 0.00
+    border_guard_gain: 0.00
+    max_desired_angle: 0.20
+    kp_heading: 3.20
+    kd_yaw_rate: 0.16
+    ki_heading_trim: 0.015
+    max_cruise_yaw_rate: 1.20
+    error_deadband: 0.03
+    d_filter_alpha: 0.35
+
+    # DUAL LANE-LOSS BEHAVIOR
+    end_of_track_yaw_deg: 10.0
+    end_of_track_lost_s: 0.20
+    finish_odometry_start_x: 8.0
+    off_lane_spin_yaw_deg: 30.0
+    recovery_spin_yaw_rate: 1.60
+    recovery_align_yaw_rate: 1.15
+    recovery_confirm_frames: 2
+    recovery_timeout_s: 6.0
+
+    # ADAPTIVE SLOWDOWN THRESHOLDS (stay at 0.85 m/s when centered; ease only on large border corrections)
+    lane_error_slow: 0.16
+    lane_error_full_slow: 0.45
+    heading_slow: 0.08
+    heading_full_slow: 0.28
+    turn_rate_slow: 0.35
+    turn_rate_full_slow: 1.25
+
+    # TOPICS
+    lane_error_topic: "/lane_error"
+    lane_detected_topic: "/lane_detected"
+    target_lane_topic: "/target_lane"
+    imu_topic: "/imu/data"
+    joint_states_topic: "/joint_states"
+    tof_topic: "/tof/range"
+    cmd_vel_topic: "/cmd_vel"

@@ -1,0 +1,76 @@
+# =============================================================================
+# TASK 1 SETTINGS — Straight 10 m Single-Lane Full-Speed Run
+# Edit ONLY this file for Task 1 tuning (does NOT affect Task 2).
+# =============================================================================
+real_mission_controller:
+  ros__parameters:
+    task: 1
+    enable_drive: false
+    control_rate_hz: 50.0
+
+    # TRACK & ROBOT GEOMETRY (10 m track, 40 cm lane, 130 mm wheels)
+    # goal_x: 10.50 stops slightly past the 10.0 m finish line with zero pre-finish deceleration
+    start_x: 0.00
+    goal_x: 10.50
+    lane_width_m: 0.40
+    tof_x_m: 0.325
+    wheel_radius_m: 0.065
+    track_width_m: 0.20849
+    max_wheel_rpm: 250.0
+
+    # SPEEDS (m/s) — adjust live with dashboard [+]/[-] or `speed:=...`
+    # correction_speed_ratio: 0.72 keeps corrections smooth at ANY speed (never slams down to 0.35 m/s!)
+    finish_brake_before_goal: false
+    cruise_speed: 0.55
+    correction_speed: 0.40
+    correction_speed_ratio: 0.72
+    finish_speed: 0.30
+    acceleration: 0.85
+    deceleration: 1.40
+    finish_deceleration: 0.75
+    finish_slow_distance: 0.60
+    finish_control_distance: 0.90
+
+    # SAFETY (20 cm ToF emergency stop always active)
+    emergency_stop_distance: 0.20
+
+    # RESPONSIVE CASCADED CAMERA -> IMU CONTROL (gentle near center, assertive near borders)
+    k_lat_angle: 0.36
+    kd_lat_angle: 0.19
+    border_guard_gain: 0.80
+    max_desired_angle: 0.34
+    kp_heading: 3.00
+    kd_yaw_rate: 0.22
+    ki_heading_trim: 0.04
+    max_cruise_yaw_rate: 1.60
+    error_deadband: 0.02
+    d_filter_alpha: 0.40
+
+    # DUAL LANE-LOSS BEHAVIOR
+    # Case 1: Near 10 m end (x >= 8.0 m) & |yaw| <= 10 deg -> finish straight on IMU+Encoders
+    end_of_track_yaw_deg: 10.0
+    end_of_track_lost_s: 0.20
+    finish_odometry_start_x: 8.0
+    # Case 2: Off-lane drift |yaw| > 30 deg -> spin opposite until lane reacquired
+    off_lane_spin_yaw_deg: 30.0
+    recovery_spin_yaw_rate: 1.60
+    recovery_align_yaw_rate: 1.15
+    recovery_confirm_frames: 2
+    recovery_timeout_s: 6.0
+
+    # ADAPTIVE SLOWDOWN THRESHOLDS (only ease speed on genuine large corrections, never stall!)
+    lane_error_slow: 0.18
+    lane_error_full_slow: 0.48
+    heading_slow: 0.10
+    heading_full_slow: 0.32
+    turn_rate_slow: 0.40
+    turn_rate_full_slow: 1.35
+
+    # TOPICS
+    lane_error_topic: "/lane_error"
+    lane_detected_topic: "/lane_detected"
+    target_lane_topic: "/target_lane"
+    imu_topic: "/imu/data"
+    joint_states_topic: "/joint_states"
+    tof_topic: "/tof/range"
+    cmd_vel_topic: "/cmd_vel"
